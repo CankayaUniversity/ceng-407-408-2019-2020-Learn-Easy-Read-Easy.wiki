@@ -3,7 +3,7 @@
 * [Abstract](#Abstract)
 
 * [1) Autism and Education](#1-Autism-and-Education)
-  * [1.a) Special Education In Autism](#1-a-Special-Education-In-Autism)
+  * [1.a) Special Education In Autism](#1a-Special-Education-In-Autism)
 
 * [2) Psychology and Sociology in Autism](#2-Psychology-and-Sociology-in-Autism)
 
