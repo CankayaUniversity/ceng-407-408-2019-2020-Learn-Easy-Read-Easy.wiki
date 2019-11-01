@@ -5,7 +5,7 @@
 * [1. Autism and Education](#1-Autism-and-Education)
   * [1.a Special Education In Autism](#1a-Special-Education-In-Autism)
 * [2. Psychology and Sociology in Autism](#2-Psychology-and-Sociology-in-Autism)
-* [3. Affect of Serious Mobile Games on Special Children](#3-Affect-of-Serious-Mobile-Games-on-Special-Children)
+* [3. Educational Affect of Serious Mobile Games on Special Children](#3-Educational-Affect-of-Serious-Mobile-Games-on-Special-Children)
 
 
 ## __Abstract__
@@ -50,7 +50,7 @@ Teaching social skills to children with autism;
 - Social cohesion (sharing, fulfilling responsibilities, obeying rules) behaviors are increasing,
 - Develops self-control skills (such as controlling anger / anger, impulse control, obeying rules, time management, problem solving, accepting criticism, expressing emotions). [3]
 
-## 3. Affect of Serious Mobile Games on Special Children
+## 3. Educational Affect of Serious Mobile Games on Special Children
 
 An American psychiatrist, Leo Kanner (1943) described Autism as a condition that resulting from a brain disorder that takes place during the first 2 and a half years of childhood. Nowadays, mobile devices are prevalent in our lives. Their numerous potentials make them educational friendly. [4] 
 
