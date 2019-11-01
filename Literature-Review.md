@@ -1,6 +1,11 @@
 ## Table of Contents
 
-[Autism and Education](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Learn-Easy-Read-Easy/wiki/Literature-Review#Autism-and-Education)
+* [Abstract](#Abstract)
+
+* [1) Autism and Education](#Autism-and-Education)
+  * [1.a) Special Education In Autism](#Special-Education-In-Autism)
+
+* [2) Psychology and Sociology in Autism](#Psychology-and-Sociology-in-Autism)
 
 
 ## __Abstract__
