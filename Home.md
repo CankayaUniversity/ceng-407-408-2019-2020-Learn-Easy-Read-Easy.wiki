@@ -1,1 +1,10 @@
-Welcome to the ceng-407-408-2019-2020-Learn-Easy-Read-Easy wiki!
+# LEARN EASY READ EASY !
+
+
+### Members : 
+
+_Elif Solmaz_
+
+_Kenan Özütemiz_
+
+_Büşra Karausta_
