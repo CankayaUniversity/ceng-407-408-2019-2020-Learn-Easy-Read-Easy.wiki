@@ -20,3 +20,9 @@ Another point to be considered is the intensive and continuous implementation of
 #### Special Education In Autism
 
 It is the education provided for autistic children to acquire the necessary and age-appropriate self-care, mental, social and communication skills in order to be fully independent or at least dependent. Speech and language therapies within the special education program aim to provide children with autistic characteristics to improve their speaking and language skills, to improve and improve their relationships. Occupational therapy is applied to improve self-care skills of children with autism, balance and coordination, hand and eye coordination, coarse and fine motor skills [2].
+
+
+
+
+### References
+[1] https://www.otizmvakfi.org.tr/tedavi-ve-egitim/
