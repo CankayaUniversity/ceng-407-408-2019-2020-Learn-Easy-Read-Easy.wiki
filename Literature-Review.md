@@ -1,6 +1,6 @@
 ## Table of Contents
 
-[Autism and Education](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Learn-Easy-Read-Easy/wiki/Literature-Review#AutismandEducation)
+[Autism and Education](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Learn-Easy-Read-Easy/wiki/Literature-Review#Autism-and-Education)
 
 
 ## __Abstract__
