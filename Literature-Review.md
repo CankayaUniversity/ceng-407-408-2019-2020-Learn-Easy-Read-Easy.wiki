@@ -5,6 +5,7 @@ Virtual education is modernized and popularized today. There are various educati
 For children with autism, learning is more difficult. For this reason, games for children with autism are designed to be more sensitive, careful with their contents and without any negativity in their education. In this project, we have developed a mobile game in the education of children with autism without taking any psychological, psychological harm and considering the adequacy of learning skills.
 
 ###Autism and Education
+
 The education of autistic children is not limited to school or individual therapies and is a twenty-four-hour process that must be continued in all aspects of life. Since autistic children have different characteristics, an Individualized Education Program (IEP) should be prepared for each child's education [1]. The most important factor to be considered in the education and treatment of autism is to ensure the participation of the family in education. It is important for the child's development that the family is included in the IEP, learning the methods used in education and using them when necessary. 
 Another point to be considered is the intensive and continuous implementation of the training.
 - An autism-specific program developed for children with autism,
