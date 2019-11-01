@@ -1,9 +1,14 @@
+## Table of Contents
+
+
+
+
 ## __Abstract__
 
 Virtual education is modernized and popularized today. There are various educational mobile applications and games for everyone from adult to child. Nowadays, there are many mobile applications or games that are very useful, especially for children, which facilitate learning and develop. There are so many applications for children, but not all children can learn and develop with the same games. 
 For children with autism, learning is more difficult. For this reason, games for children with autism are designed to be more sensitive, careful with their contents and without any negativity in their education. In this project, we have developed a mobile game in the education of children with autism without taking any psychological, psychological harm and considering the adequacy of learning skills.
 
-## Autism and Education
+## 1) Autism and Education
 
 The education of autistic children is not limited to school or individual therapies and is a twenty-four-hour process that must be continued in all aspects of life. Since autistic children have different characteristics, an Individualized Education Program (IEP) should be prepared for each child's education [1]. The most important factor to be considered in the education and treatment of autism is to ensure the participation of the family in education. It is important for the child's development that the family is included in the IEP, learning the methods used in education and using them when necessary. 
 Another point to be considered is the intensive and continuous implementation of the training.
@@ -16,12 +21,12 @@ Another point to be considered is the intensive and continuous implementation of
 - To be systematic, to teach by following the skill steps
 - It is very important to complete with the integration processes in which they are together with their peers.
 
-### Special Education In Autism
+### 1.1) Special Education In Autism
 
 It is the education provided for autistic children to acquire the necessary and age-appropriate self-care, mental, social and communication skills in order to be fully independent or at least dependent. Speech and language therapies within the special education program aim to provide children with autistic characteristics to improve their speaking and language skills, to improve and improve their relationships. Occupational therapy is applied to improve self-care skills of children with autism, balance and coordination, hand and eye coordination, coarse and fine motor skills [2].
 
 
-## Psychology and Sociology in Autism
+## 2) Psychology and Sociology in Autism
 
 Autism is a complex neurodevelopmental disorder encompassing severe abnormalities in reciprocal social interaction, verbal and nonverbal communication, accompanied by restricted and repetitive behaviours and interests. These behavioural symptoms are present in very early childhood, before the age of 36 months. There is much variability in the disorder in terms of intellectual functioning, language ability, and severity of behavioural symptoms. A large proportion of children with autism (between 50 and 70 per cent) have additional learning disabilities (i.e. an IQ lower than 70), while such disabilities are absent in the remaining children, who are often described as ‘high-functioning’. For some children, language is limited or absent altogether. For others, speech can be fluent, but even so, their use of language to communicate in social contexts (e.g. conversations) is odd, awkward, and often one-sided.
  	Autism is defined as one of the neurodevelopmental disabilities which continue for life and affect social development, communication and behaviors of the individuals in a negative sense. In addition, it was seen that the first reaction of the parents' children to get autism was also the intense sadness.  Parents have expressed concern about the future of their children, depending on the strength of their children's self-expression.  It has been determined that the society has negative attitudes towards autistic children and that parents would like to see the society to be more moderate towards autistic children. [2]
