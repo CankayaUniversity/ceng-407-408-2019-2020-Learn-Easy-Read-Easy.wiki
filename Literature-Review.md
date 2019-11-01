@@ -2,7 +2,6 @@
 
 
 
-
 ## __Abstract__
 
 Virtual education is modernized and popularized today. There are various educational mobile applications and games for everyone from adult to child. Nowadays, there are many mobile applications or games that are very useful, especially for children, which facilitate learning and develop. There are so many applications for children, but not all children can learn and develop with the same games. 
