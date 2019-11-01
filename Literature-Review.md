@@ -5,7 +5,7 @@
 * [1. Autism and Education](#1-Autism-and-Education)
   * [1.a Special Education In Autism](#1a-Special-Education-In-Autism)
 * [2. Psychology and Sociology in Autism](#2-Psychology-and-Sociology-in-Autism)
-* [3. Affect-of-Serious-Mobile-Games-on-Special-Children](#3-Affect-of-Serious-Mobile-Games-on-Special-Children)
+* [3. Affect of Serious Mobile Games on Special Children](#3-Affect-of-Serious-Mobile-Games-on-Special-Children)
 
 
 ## __Abstract__
