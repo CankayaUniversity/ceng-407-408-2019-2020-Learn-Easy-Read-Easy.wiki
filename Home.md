@@ -8,8 +8,8 @@ Our game is an educational game for children that will help the education of chi
 
 >  ### Members : 
 
-> > _Elif Solmaz_
+>   *  _Elif Solmaz_
 
-> > _Kenan Özütemiz_
+>   * _Kenan Özütemiz_
 
-> > _Büşra Karausta_
+>   * _Büşra Karausta_
