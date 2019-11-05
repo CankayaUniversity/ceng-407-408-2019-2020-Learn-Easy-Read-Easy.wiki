@@ -8,6 +8,9 @@
 * [3. Educational Affect of Serious Mobile Games on Special Children](#3-Educational-Affect-of-Serious-Mobile-Games-on-Special-Children)
 
 
+***
+
+
 ## __Abstract__
 
 Virtual education is modernized and popularized today. There are various educational mobile applications and games for everyone from adult to child. Nowadays, there are many mobile applications or games that are very useful, especially for children, which facilitate learning and develop. There are so many applications for children, but not all children can learn and develop with the same games. 
@@ -63,6 +66,8 @@ with autism and enhance autonomy as much as possible through the use of the late
 Nowadays, people with disabilities specifically persons with difficulties in social and emotional aspects spend and enhance their implications through playing mobile game applications that were in line in the augmentation of their impairments. Through thorough study and analysis of the existing studies presented by many authors about children with autism, the researchers created a mobile game application wherein students with autism can learn and have fun guided by their guardian. The features of this game application have a scoring system for focus monitoring, eyecatching graphics, simple level of exercises, video tutorial and background music that coincide with the current educational teachings. [6]  
 
 
+
+***
 
 ### References
 [1] Autism and Education
