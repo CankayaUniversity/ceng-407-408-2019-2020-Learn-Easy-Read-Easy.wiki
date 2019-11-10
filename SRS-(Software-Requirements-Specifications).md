@@ -4,19 +4,19 @@
 
 1. [Introduction](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Learn-Easy-Read-Easy/wiki/SRS-(Software-Requirements-Specifications)#1-introduction)
 
-   1.1. [Purpose](#Purpose)
+   1.1. [Purpose](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Learn-Easy-Read-Easy/wiki/SRS-(Software-Requirements-Specifications)#1.1-Purpose)
 
-   1.2. [Scope](#Scope)
+   1.2. [Scope](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Learn-Easy-Read-Easy/wiki/SRS-(Software-Requirements-Specifications)#1.2-Scope)
 
-   1.3. [Glossary](#Glossary)
+   1.3. [Glossary](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Learn-Easy-Read-Easy/wiki/SRS-(Software-Requirements-Specifications)#1.3-Glossary)
 
-   1.4  [Overview of Document](#Overview-of-Document)
+   1.4  [Overview of Document](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Learn-Easy-Read-Easy/wiki/SRS-(Software-Requirements-Specifications)#1.4-Overview-of-Document)
 
 .
 .
 .
 
-4. [References](#References)
+4. [References](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Learn-Easy-Read-Easy/wiki/SRS-(Software-Requirements-Specifications)#4-References)
 
 # 1. Introduction
 
