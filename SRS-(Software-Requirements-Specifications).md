@@ -2,7 +2,7 @@
 
 ## Table of Contents
 
-1. [Introduction](#Introduction)
+1. [Introduction](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Learn-Easy-Read-Easy/wiki/SRS-%28Software-Requirements-Specifications#Introduction)
 
    1.1. [Purpose](#Purpose)
 
