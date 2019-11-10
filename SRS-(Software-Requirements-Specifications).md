@@ -24,6 +24,13 @@ Autism Spectrum Disorder (ASD) is a pervasive developmental disorder which affec
 
 ## 1.1 Purpose
 
-The aim of the project is to make this basic information permanent for children with autism who have learning difficulties and who need basic information.
+The aim of the project is to make this basic information permanent for children with autism disability who have learning difficulties and who need basic information.This basic information is divided into 3 main groups. These groups consist of alphabet information, basic number information, and basic color information. Our project aims to give these information by considering the psychological status and learning speed of special children. It is aimed to reach a successful point by carrying out joint studies with professional people who closely observe the special situations of children with autism and conduct academic studies on this subject. This document includes detailed of software functionalities. Moreover, explains how children with autism disability interact and learn with the educational games.
+
+
+## 1.2 Scope
+
+In the beginning of the project, we aimed to support the education of children with autism. We were aware of the fact that children with autism have difficulties in understanding and learning, unlike children in formal education. In order to complete this shortage, we wanted to create an easy-to-reach area to help preschool children with autism having fun while learning.
+
+We have benefited from concrete and abstract concepts that will help special children learn by getting help from experts and articles examining psychological, educational and social relationships. If we need to explain briefly these concepts, we took advantage of visuals, sounds and colors that will not break the bounds with reality considering the speed of learning. We created game objects by identifying their learning levels. We have developed this game environment for simple, effective and lasting learning.
 
 
