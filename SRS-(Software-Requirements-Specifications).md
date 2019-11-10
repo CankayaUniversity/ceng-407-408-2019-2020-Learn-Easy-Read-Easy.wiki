@@ -5,6 +5,6 @@
 1. [Introduction](#Introduction)
 
    1.1. [Purpose](#Purpose)
-   * 1.2. [Scope](#Scope)
-   * 1.3. [Glossary](#Glossary)
+   `\n`1.2. [Scope](#Scope)
+   `\n`1.3. [Glossary](#Glossary)
  
