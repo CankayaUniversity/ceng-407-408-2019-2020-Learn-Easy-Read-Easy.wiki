@@ -26,20 +26,33 @@
 
 3. [Requirements Specification](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Learn-Easy-Read-Easy/wiki/SRS-(Software-Requirements-Specifications)#3-Requirements-Specification)
 
- 3.1  [External Interface Requirements](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Learn-Easy-Read-Easy/wiki/SRS-(Software-Requirements-Specifications)#31-External-Interface-Requirements) 
+   3.1  [External Interface Requirements](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Learn-Easy-Read-Easy/wiki/SRS-(Software-Requirements-Specifications)#31-External-Interface-Requirements) 
 
-   3.1.1  [User Interfaces](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Learn-Easy-Read-Easy/wiki/SRS-(Software-Requirements-Specifications)#311-User-Interfaces )
+      3.1.1  [User Interfaces](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Learn-Easy-Read-Easy/wiki/SRS-(Software-Requirements-Specifications)#311-User-Interfaces)
 
-  3.1.2  [Hardware Interfaces](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Learn-Easy-Read-Easy/wiki/SRS-(Software-Requirements-Specifications)#312-Hardware-Interfaces )
+      3.1.2  [Hardware Interfaces](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Learn-Easy-Read-Easy/wiki/SRS-(Software-Requirements-Specifications)#312-Hardware-Interfaces)
 
-  3.1.3  [Software Interfaces](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Learn-Easy-Read-Easy/wiki/SRS-(Software-Requirements-Specifications)#313-Software-Interfaces )
+      3.1.3  [Software Interfaces](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Learn-Easy-Read-Easy/wiki/SRS-(Software-Requirements-Specifications)#313-Software-Interfaces)
 
-  3.1.4  [Communications Interfaces](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Learn-Easy-Read-Easy/wiki/SRS-(Software-Requirements-Specifications)#314-Communications-Interfaces )
+      3.1.4  [Communications Interfaces](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Learn-Easy-Read-Easy/wiki/SRS-(Software-Requirements-Specifications)#314-Communications-Interfaces)
 
+   3.2  [Software Quality Attributes](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Learn-Easy-Read-Easy/wiki/SRS-(Software-Requirements-Specifications)#32-Software-Quality-Attributes)
 
+      3.2.1  [Portability](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Learn-Easy-Read-Easy/wiki/SRS-(Software-Requirements-Specifications)#321-Portability)
 
+      3.2.2  [Performance](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Learn-Easy-Read-Easy/wiki/SRS-(Software-Requirements-Specifications)#322-Performance)
 
-.
+      3.2.3  [Usability](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Learn-Easy-Read-Easy/wiki/SRS-(Software-Requirements-Specifications)#323-Usability)
+
+      3.2.4  [Adaptability](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Learn-Easy-Read-Easy/wiki/SRS-(Software-Requirements-Specifications)#324-Adaptability)
+
+      3.2.5  [Safety Requirements](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Learn-Easy-Read-Easy/wiki/SRS-(Software-Requirements-Specifications)#325-Safety-Requirements)
+
+      3.2.6  [Extensibility](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Learn-Easy-Read-Easy/wiki/SRS-(Software-Requirements-Specifications)#326-Extensibility)
+
+      3.2.7  [Efficiency](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Learn-Easy-Read-Easy/wiki/SRS-(Software-Requirements-Specifications)#327-Efficiency)
+
+      3.2.8  [Testability](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Learn-Easy-Read-Easy/wiki/SRS-(Software-Requirements-Specifications)#328-Testability)
 
 4. [References](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Learn-Easy-Read-Easy/wiki/SRS-(Software-Requirements-Specifications)#4-References)
 
@@ -119,4 +132,25 @@ There are no external communications interface requirements.
 ## 3.1.5. Visual interfaces
 
 Adobe Photoshop for 2-D and 3ds Max for 3-D images will be used. Animation will be made with 2d visuals using a certain number of frames for animation.
+
+## 3.2 Software Quality Attributes
+
+###  3.2.1 Portability
+
+### 3.2.2 Performance
+
+### 3.2.3 Usability
+
+### 3.2.4 Adaptability
+
+### 3.2.5 Safety Requirements
+
+### 3.2.6 Extensibility
+
+### 3.2.7 Efficiency
+
+### 3.2.8 Testability
+
+
+
 
