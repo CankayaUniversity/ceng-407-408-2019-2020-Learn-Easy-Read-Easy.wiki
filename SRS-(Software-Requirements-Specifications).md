@@ -113,23 +113,23 @@ Our methodology that contributes to the development process we will use during t
 
 ## 3.1 External Interface Requirements
 
-## 3.1.1. User interfaces
+### 3.1.1. User interfaces
  
  The user interface will be worked on Android or IOS. 
 
-## 3.1.2. Hardware interfaces 
+### 3.1.2. Hardware interfaces 
 
 Devices must be smartphones and must include speakers and touchpad. There must be sufficient storage space for the application. 
 
-## 3.1.3. Software interfaces
+### 3.1.3. Software interfaces
 
 Since this game is developed for smartphones, iOS and Android are the most important software needed for this game to work. Unity is used to create user interfaces and create in-game animations.
 
-## 3.1.4. Communications interfaces 
+### 3.1.4. Communications interfaces 
 
 There are no external communications interface requirements.
 
-## 3.1.5. Visual interfaces
+### 3.1.5. Visual interfaces
 
 Adobe Photoshop for 2-D images and 3ds Max for 3-D models will be used. Animation will be made with 2d visuals using a certain number of frames for animation.
 
