@@ -79,7 +79,7 @@ We have identified the points that we need to pay attention to when designing th
 ## 1.3 Glossary
 
 | Term | Description |
-| - | ------ |
+| ---- | ------ |
 | Unity 3D | Unity is a cross-platform game engine developed by Unity Technologies, primarily used to develop video games and simulations for computers, consoles and mobile devices. |
 | Autism | Autism is a congenital neurobiological disorder that is accepted to be caused by the different structure or functioning of the brain and nervous system. [2] |
 | Singleplayer | A game mode in which only one player plays the game. |
@@ -179,6 +179,17 @@ Adobe Photoshop for 2-D images and 3ds Max for 3-D models will be used. Animatio
 ### 3.2.7 Efficiency
 
 * The communication of each unit within the system is kept simple and the adequacy of performance is ensured. Each game will be played in a fixed frame. Thus, the performance of the project will be constant and high.
+
+## 3.3 Performance Requirement
+
+* In order for the games to be able to run efficiently, the device on which the game is played must meet certain requirements. The devices that meet the following requirements will be able to play games smoothly.
+
+1. Operating System : Minimum Android 4.2 "Jelly Bean"
+2. Processor        : Intel Atom® Processor Z2520 1.2 GHz, or faster processor
+3. Storage          : Between 850 MB and 1.2 GB, depending on the language version
+4. RAM              : Minimum of 512 MB, 2 GB is recommended
+
+
 
 
 # 4. References
