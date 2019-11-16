@@ -61,6 +61,7 @@ We have identified the points that we need to pay attention to when designing th
 # 2. OVERALL DESCRIPTION 
 
 ## 2.1 Product Perspective 
+LERE: Learn Easy Read Easy is an educational game project for children to help educate children in need of special attention. These special children have problems in learning the basic concepts, so a series of mobile games will be designed to provide them with the basic reading information they can understand, and teach counting numbers and colors. The small games included in the game will help children learn the basic alphabets, numbers and colors they need to learn, in a fun reality. The game will be designed in singleplayer mode and parental control will be added as the game will be prepared for children. At the end of this game, when the children complete their education and successfully complete the games, the project objective will be achieved. If the child cannot complete his / her learning on the pieces of play, that is, if the percentage of success is not at the required level, the child must repeat the game until the required level is reached. In such cases, status monitoring is provided by the parent as the game will be controlled by the parents. On the parental control side, it will be designed as a platform where the parent can monitor the development of his or her child on each small playground.
 
 ### 2.1.1 Development Methodology
 
