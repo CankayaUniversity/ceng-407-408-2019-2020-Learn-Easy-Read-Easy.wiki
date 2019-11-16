@@ -81,9 +81,9 @@ We have identified the points that we need to pay attention to when designing th
 | Term | Description |
 | - | ------ |
 | Unity 3D | Unity is a cross-platform game engine developed by Unity Technologies, primarily used to develop video games and simulations for computers, consoles and mobile devices. |
-| Autism | Autism is a congenital neurobiological disorder that is accepted to be caused by the different structure or functioning of the brain and nervous system. |
+| Autism | Autism is a congenital neurobiological disorder that is accepted to be caused by the different structure or functioning of the brain and nervous system. [2] |
 | Singleplayer | A game mode in which only one player plays the game. |
-| 3ds Max | 3ds Max is a computer graphics program for creating 3D models, animations, and digital images. |
+| 3ds Max | 3ds Max is a computer graphics program for creating 3D models, animations, and digital images. [1] |
 | Frame Per Second | The number of complete scans of the display screen that occur each second. |
 | Parental Control System Interface | It is a parent mode where the child's development is monitored and some permissions are granted. |
 | Child Learning Interface | It is the mode in which the child has a play environment in which he sees, receives education and tests what he has learned. |
@@ -98,7 +98,7 @@ LERE: Learn Easy Read Easy is an educational game project for children to help e
 
 ### 2.1.1 Development Methodology
 
-Our methodology that contributes to the development process we will use during the project is Agile methodology. During the development of Agile methodology, it will contribute to us to make additions according to needs and to go through a flexible process. This methodology is a sprint that is a period of time allocated for a particular phase of a project. Sprints are considered to be complete when the time period expires. There may be disagreements among the members of the team as to whether or not the development is satisfactory; however, there will be no more work on that particular phase of the project. The remaining phases of the project will continue to develop within their respective time frames. During the development period, agile methodology has 3 main roles. The Product Owner oversees all the business conditions of the project to ensure the right product is built and in the right order. The Scrum Master is the team’s coach; they help the teamwork together effectively. And the team works together to determine the best approach to achieve the product goals that are outlined by the product owner. We have daily stand-up meetings which are also called Daily Scrum meetings. The Scrum sessions are held daily by the team so they can share pertinent information. These meetings are designed to keep all team members equally informed and updated on the status of the project. There are three levels of Agile development planning: release, iteration, and task. In the beginning stages, project developers and customers meet to discuss the primary user stories that are needed for the software. When Agile programming is done properly, organizations can continually find ways to increase the value to their customers.
+Our methodology that contributes to the development process we will use during the project is Agile methodology. During the development of Agile methodology, it will contribute to us to make additions according to needs and to go through a flexible process. This methodology is a sprint that is a period of time allocated for a particular phase of a project. Sprints are considered to be complete when the time period expires. There may be disagreements among the members of the team as to whether or not the development is satisfactory; however, there will be no more work on that particular phase of the project. The remaining phases of the project will continue to develop within their respective time frames. During the development period, agile methodology has 3 main roles. The Product Owner oversees all the business conditions of the project to ensure the right product is built and in the right order. The Scrum Master is the team’s coach; they help the teamwork together effectively. And the team works together to determine the best approach to achieve the product goals that are outlined by the product owner. We have daily stand-up meetings which are also called Daily Scrum meetings. The Scrum sessions are held daily by the team so they can share pertinent information. These meetings are designed to keep all team members equally informed and updated on the status of the project. There are three levels of Agile development planning: release, iteration, and task. In the beginning stages, project developers and customers meet to discuss the primary user stories that are needed for the software. When Agile programming is done properly, organizations can continually find ways to increase the value to their customers. [3]
 
 ## 2.2 User Characteristic 
 
@@ -181,6 +181,9 @@ Adobe Photoshop for 2-D images and 3ds Max for 3-D models will be used. Animatio
 * The communication of each unit within the system is kept simple and the adequacy of performance is ensured. Each game will be played in a fixed frame. Thus, the performance of the project will be constant and high.
 
 
+# 4. References
+
+[1] [What is 3ds Max & What is it Used For? , https://conceptartempire.com/what-is-3ds-max/](https://conceptartempire.com/what-is-3ds-max/)
 
 
 
