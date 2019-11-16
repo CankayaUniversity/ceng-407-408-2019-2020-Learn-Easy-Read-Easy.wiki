@@ -90,7 +90,7 @@ We have identified the points that we need to pay attention to when designing th
 
 ## 1.4 Overview of Document
 
-There are three main sections to this document. The first part, “Introduction", generally describes the main purpose, scope and glossary of this project. The second part, “Overall Description”, shows the system environment, materials used and usage status diagrams and functional requirements. In the third section, "Specification of Requirements ” contains a more detailed description of Portability, Performance, Usability, Adaptability, Security Requirements, Extensibility, and Efficiency.
+There are three main sections to this document. The first part, “Introduction", generally describes the main purpose, scope and glossary of this project. The second part, “Overall Description”, shows the system environment, materials used and usage status diagrams and functional requirements. In the third section, "Requirements Specification” contains a more detailed description of Portability, Performance, Usability, Adaptability, Security Requirements, Extensibility, and Efficiency.
 
 # 2. Overall Description
 
