@@ -1,3 +1,3 @@
 
-![WorkPlann](https://raw.githubusercontent.com/CankayaUniversity/ceng-407-408-2019-2020-Learn-Easy-Read-Easy/master/workPlanLERE.png)
+![WorkPlann](https://user-images.githubusercontent.com/40864882/68994685-f5318000-0896-11ea-901f-13b63f5dbcee.png)
 
