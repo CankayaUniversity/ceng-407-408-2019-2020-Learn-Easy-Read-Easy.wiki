@@ -116,5 +116,7 @@ Since this game is developed for smartphones, iOS and Android are the most impor
 
 There are no external communications interface requirements.
 
+## 3.1.5. Visual interfaces
 
+Adobe Photoshop for 2-D and 3ds Max for 3-D images will be used. Animation will be made with 2d visuals using a certain number of frames for animation.
 
