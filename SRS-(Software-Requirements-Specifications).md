@@ -69,9 +69,6 @@ LERE: Learn Easy Read Easy is an educational game project for children to help e
 
 ### 2.2.1 Participants
 
-2.2 User Characteristics
-2.2.1. Participants
-
 2.2.1.1. The participant must be a special child with autism.
 
 2.2.1.2. The participant should not have hand or eye disability.
@@ -83,5 +80,5 @@ LERE: Learn Easy Read Easy is an educational game project for children to help e
 
 2.2.2.2. Admin must read and understand English language due to simulation language is English.
 
-2.2.2.3. The administrator should know how to use the phone.
+2.2.2.3. Admin should know how to use the phone.
 
