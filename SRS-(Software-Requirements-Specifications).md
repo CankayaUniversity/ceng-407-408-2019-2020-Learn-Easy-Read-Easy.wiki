@@ -185,6 +185,10 @@ Adobe Photoshop for 2-D images and 3ds Max for 3-D models will be used. Animatio
 
 [1] [What is 3ds Max & What is it Used For? , https://conceptartempire.com/what-is-3ds-max/](https://conceptartempire.com/what-is-3ds-max/)
 
+[2] [What is autism?](https://otsimo.com/tr/otizm-nedir-otizmin-belirtileri-tedavisi/)
+
+[3] [WHAT IS AGILE METHODOLOGY?](https://luis-goncalves.com/what-is-agile-methodology/)
+
 
 
 
