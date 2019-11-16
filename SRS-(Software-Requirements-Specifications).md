@@ -100,13 +100,21 @@ Our methodology that contributes to the development process we will use during t
 
 ## 3.1 External Interface Requirements
 
-## 3.1.1. User interfaces 
+## 3.1.1. User interfaces
+ 
+ The user interface will be worked on Android or IOS. 
 
 ## 3.1.2. Hardware interfaces 
 
+Devices must be smartphones and must include speakers and touchpad. There must be sufficient storage space for the application. 
+
 ## 3.1.3. Software interfaces
 
+There are no external software interface requirements. 
+
 ## 3.1.4. Communications interfaces 
+
+There are no external communications interface requirements.
 
 
 
