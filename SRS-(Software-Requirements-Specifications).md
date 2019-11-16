@@ -110,7 +110,7 @@ Devices must be smartphones and must include speakers and touchpad. There must b
 
 ## 3.1.3. Software interfaces
 
-There are no external software interface requirements. 
+Since this game is developed for smartphones, iOS and Android are the most important software needed for this game to work. Unity is used to create user interfaces and create in-game animations.
 
 ## 3.1.4. Communications interfaces 
 
