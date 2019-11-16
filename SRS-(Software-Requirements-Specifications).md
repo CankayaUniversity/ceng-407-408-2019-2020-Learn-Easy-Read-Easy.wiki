@@ -137,13 +137,22 @@ Adobe Photoshop for 2-D and 3ds Max for 3-D images will be used. Animation will 
 
 ###  3.2.1 Portability
 
+* LERE is designed for the devices with IOS,  Android version 4.1(Jelly Bean) and above, so LERE must work properly with the possible new versions of Android and IOS platforms. 
+
 ### 3.2.2 Performance
+
+* The game frame rate must be 30 frames per second.
+* The game environment should start with the game selection screen and the game environment should be created when the game is selected.
 
 ### 3.2.3 Usability
 
 ### 3.2.4 Adaptability
 
+* Game interfaces will be divided into two; Child Learning Interface and Parental Control Interface. Since the percentage of progress of the child needs to be transferred from the Child Learning Interface to the Parental Control Interface between these two interfaces, this information will be updated in the Parental Control System Interface to adapt the information.
+
 ### 3.2.5 Safety Requirements
+
+* The time spent by the child in the game should be limited to the child's eye and physiological health. This limitation will be provided through the Parental Control System Interface. The parent will unlock the games that the child should play every day from their interface and the child will only have access to those games.
 
 ### 3.2.6 Extensibility
 
