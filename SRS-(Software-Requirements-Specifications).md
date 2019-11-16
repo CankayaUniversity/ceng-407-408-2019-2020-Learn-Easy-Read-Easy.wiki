@@ -67,6 +67,7 @@ We have identified the points that we need to pay attention to when designing th
 ## 2.2 User Characteristic 
 
 ### 2.2.1 Participants
+
 2.2 User Characteristics
 2.2.1. Participants
 2.2.1.1. The participant must be a special child with autism.
@@ -74,6 +75,7 @@ We have identified the points that we need to pay attention to when designing th
 
 
 ### 2.2.2 Admin
+
 2.2.2.1. Admin should be the parent of the individual with Autism.
 2.2.2.2. Admin must read and understand English language due to simulation language is English.
 2.2.2.3. The administrator should know how to use the phone.
