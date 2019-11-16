@@ -24,6 +24,17 @@
 
       2.2.2  [Admin](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Learn-Easy-Read-Easy/wiki/SRS-(Software-Requirements-Specifications)#222-Admin)
 
+3. [Requirements Specification](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Learn-Easy-Read-Easy/wiki/SRS-(Software-Requirements-Specifications)#3-Requirements-Specification)
+
+ 3.1  [External Interface Requirements](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Learn-Easy-Read-Easy/wiki/SRS-(Software-Requirements-Specifications)#31-External-Interface-Requirements) 
+
+   3.1.1  [User Interfaces](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Learn-Easy-Read-Easy/wiki/SRS-(Software-Requirements-Specifications)#311-User-Interfaces )
+
+  3.1.2  [Hardware Interfaces](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Learn-Easy-Read-Easy/wiki/SRS-(Software-Requirements-Specifications)#312-Hardware-Interfaces )
+
+  3.1.3  [Software Interfaces](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Learn-Easy-Read-Easy/wiki/SRS-(Software-Requirements-Specifications)#313-Software-Interfaces )
+
+  3.1.4  [Communications Interfaces](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Learn-Easy-Read-Easy/wiki/SRS-(Software-Requirements-Specifications)#314-Communications-Interfaces )
 
 
 
