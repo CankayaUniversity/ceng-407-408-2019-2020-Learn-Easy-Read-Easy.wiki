@@ -27,7 +27,7 @@ Autism Spectrum Disorder (ASD) is a pervasive developmental disorder which affec
 The aim of the project is to make this basic information permanent for children with autism disability who have learning difficulties and who need basic information.This basic information is divided into 3 main groups. These groups consist of alphabet information, basic number information, and basic color information. Our project aims to give these information by considering the psychological status and learning speed of special children. It is aimed to reach a successful point by carrying out joint studies with professional people who closely observe the special situations of children with autism and conduct academic studies on this subject. This document includes detailed of software functionalities. Moreover, explains how children with autism disability interact and learn with the educational games.
 
 
-## 1.2 Scope
+## 1.2 Scope of Project
 
 In the beginning of the project, we aimed to support the education of children with autism. We were aware of the fact that children with autism have difficulties in understanding and learning, unlike children in formal education. In order to complete this shortage, we wanted to create an easy-to-reach area to help preschool children with autism having fun while learning.
 
@@ -39,5 +39,7 @@ If necessary, the parent will inform the child which games fail and which child 
 In addition to the alphabet training, basic number counting skills will also be gamified. Before the games, the instructor will practice counting and then be expected to complete multiple choice games to entertain and test what he has learned. If the expected repetition does not complete the game, the parents will be informed at the panel.
 
 We have identified the points that we need to pay attention to when designing the part where we will teach children the colors and the game part where we will test what children learn. We found that we need to teach colors in a fun way for children, and we set colors as basic colors. We aimed to design color games in the following order; in the part where we teach colors, we will match each color to an object in the real world, and these colors will provide a more specific match in the child's head, and the colors will be taught over and over again with a tiny animation. After the training, in the part where we test what the child has learned, multiple-choice questions will be asked to the children as in the numbers section and voice repetitions will be made, in this way both the education of the child will be reinforced and the level of the colors taught will be tested.
+
+## 1.3 Overview of Document
 
 
