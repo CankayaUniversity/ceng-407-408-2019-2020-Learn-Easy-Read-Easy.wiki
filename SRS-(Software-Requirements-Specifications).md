@@ -78,7 +78,7 @@ We have identified the points that we need to pay attention to when designing th
 
 ## 1.3 Glossary
 
-|    Term    | Description |
+|    Terminology of Document   | Description |
 | ------ | ------ |
 | Unity 3D | Unity is a cross-platform game engine developed by Unity Technologies, primarily used to develop video games and simulations for computers, consoles and mobile devices. |
 | Autism | Autism is a congenital neurobiological disorder that is accepted to be caused by the different structure or functioning of the brain and nervous system. [2] |
