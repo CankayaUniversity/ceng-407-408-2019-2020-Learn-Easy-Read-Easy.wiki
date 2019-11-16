@@ -135,7 +135,7 @@ Adobe Photoshop for 2-D images and 3ds Max for 3-D models will be used. Animatio
 
 ## 3.2 Software Quality Attributes
 
-###  3.2.1 Portability
+### 3.2.1 Portability
 
 * LERE is designed for the devices with IOS,  Android version 4.1(Jelly Bean) and above, so LERE must work properly with the possible new versions of Android and IOS platforms. 
 
