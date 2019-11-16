@@ -131,7 +131,7 @@ There are no external communications interface requirements.
 
 ## 3.1.5. Visual interfaces
 
-Adobe Photoshop for 2-D and 3ds Max for 3-D images will be used. Animation will be made with 2d visuals using a certain number of frames for animation.
+Adobe Photoshop for 2-D images and 3ds Max for 3-D models will be used. Animation will be made with 2d visuals using a certain number of frames for animation.
 
 ## 3.2 Software Quality Attributes
 
@@ -145,6 +145,16 @@ Adobe Photoshop for 2-D and 3ds Max for 3-D images will be used. Animation will 
 * The game environment should start with the game selection screen and the game environment should be created when the game is selected.
 
 ### 3.2.3 Usability
+
+* First of all the game should be easy, understandable and simple.
+
+* The game should be easy to install, play and operate.
+
+* When the participant fails, there should be feedback indicating how many times the participant failed in which game.
+
+* The game consists of 3 categories.These are Letters, Numbers and Colors.
+
+* Each letter, each color and each number consists of 1 game.
 
 ### 3.2.4 Adaptability
 
