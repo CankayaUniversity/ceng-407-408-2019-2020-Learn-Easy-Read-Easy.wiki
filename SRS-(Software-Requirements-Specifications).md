@@ -80,7 +80,7 @@ We have identified the points that we need to pay attention to when designing th
 
 ## 1.4 Overview of Document
 
-# 2. OVERALL DESCRIPTION 
+# 2. Overall Description
 
 ## 2.1 Product Perspective 
 
