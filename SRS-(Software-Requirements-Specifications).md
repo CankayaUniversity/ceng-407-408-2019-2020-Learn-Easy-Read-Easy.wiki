@@ -12,8 +12,22 @@
 
    1.4  [Overview of Document](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Learn-Easy-Read-Easy/wiki/SRS-(Software-Requirements-Specifications)#14-Overview-of-Document)
 
-.
-.
+2. [Overall Description](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Learn-Easy-Read-Easy/wiki/SRS-(Software-Requirements-Specifications)#2-Overall-Description)
+
+   2.1  [Product Perspective](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Learn-Easy-Read-Easy/wiki/SRS-(Software-Requirements-Specifications)#21-Product-Perspective)
+
+      2.1.1  [Development Methodology](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Learn-Easy-Read-Easy/wiki/SRS-(Software-Requirements-Specifications)#211-Development-Methodology)
+
+   2.2  [User Characteristic](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Learn-Easy-Read-Easy/wiki/SRS-(Software-Requirements-Specifications)#22-User-Characteristic)
+
+      2.2.1  [Participants](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Learn-Easy-Read-Easy/wiki/SRS-(Software-Requirements-Specifications)#221-Participants)
+
+      2.2.2  [Admin](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Learn-Easy-Read-Easy/wiki/SRS-(Software-Requirements-Specifications)#222-Admin)
+
+
+
+
+
 .
 
 4. [References](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Learn-Easy-Read-Easy/wiki/SRS-(Software-Requirements-Specifications)#4-References)
@@ -40,6 +54,19 @@ In addition to the alphabet training, basic number counting skills will also be 
 
 We have identified the points that we need to pay attention to when designing the part where we will teach children the colors and the game part where we will test what children learn. We found that we need to teach colors in a fun way for children, and we set colors as basic colors. We aimed to design color games in the following order; in the part where we teach colors, we will match each color to an object in the real world, and these colors will provide a more specific match in the child's head, and the colors will be taught over and over again with a tiny animation. After the training, in the part where we test what the child has learned, multiple-choice questions will be asked to the children as in the numbers section and voice repetitions will be made, in this way both the education of the child will be reinforced and the level of the colors taught will be tested.
 
-## 1.3 Overview of Document
+## 1.3 Glossary
 
+## 1.4 Overview of Document
+
+# 2. OVERALL DESCRIPTION 
+
+## 2.1 Product Perspective 
+
+### 2.1.1 Development Methodology
+
+## 2.2 User Characteristic 
+
+### 2.2.1 Participants
+
+### 2.2.2 Admin
 
