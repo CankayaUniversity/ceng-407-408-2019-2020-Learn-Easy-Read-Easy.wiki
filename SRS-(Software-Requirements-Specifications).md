@@ -52,8 +52,6 @@
 
       * 3.2.7  [Efficiency](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Learn-Easy-Read-Easy/wiki/SRS-(Software-Requirements-Specifications)#327-Efficiency)
 
-      * 3.2.8  [Testability](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Learn-Easy-Read-Easy/wiki/SRS-(Software-Requirements-Specifications)#328-Testability)
-
 4. [References](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Learn-Easy-Read-Easy/wiki/SRS-(Software-Requirements-Specifications)#4-References)
 
 # 1. Introduction
@@ -166,9 +164,13 @@ Adobe Photoshop for 2-D images and 3ds Max for 3-D models will be used. Animatio
 
 ### 3.2.6 Extensibility
 
+* Since all games in the project are created independently of other games, changing any game will not affect other games. Games will be added, removable or changeable anywhere in the project. At the same time, new game categories can be added or the game category can be changed completely.
+
 ### 3.2.7 Efficiency
 
-### 3.2.8 Testability
+* The communication of each unit within the system is kept simple and the adequacy of performance is ensured. Each game will be played in a fixed frame. Thus, the performance of the project will be constant and high.
+
+
 
 
 
