@@ -93,3 +93,17 @@ LERE: Learn Easy Read Easy is an educational game project for children to help e
 
 2.2.2.3. Admin should know how to use the phone.
 
+# 3. REQUIREMENTS SPECIFICATION
+
+## 3.1 External Interface Requirements
+
+## 3.1.1. User interfaces 
+
+## 3.1.2. Hardware interfaces 
+
+## 3.1.3. Software interfaces
+
+## 3.1.4. Communications interfaces 
+
+
+
