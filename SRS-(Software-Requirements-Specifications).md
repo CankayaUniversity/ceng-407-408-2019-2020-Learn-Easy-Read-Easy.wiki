@@ -84,7 +84,7 @@ We have identified the points that we need to pay attention to when designing th
 | Autism | Autism is a congenital neurobiological disorder that is accepted to be caused by the different structure or functioning of the brain and nervous system. |
 | Singleplayer | A game mode in which only one player plays the game. |
 | 3ds Max | 3ds Max is a computer graphics program for creating 3D models, animations, and digital images. |
-| Frame Per Second | The number of images processed per second. |
+| Frame Per Second | The number of complete scans of the display screen that occur each second. |
 | Parental Control System Interface | It is a parent mode where the child's development is monitored and some permissions are granted. |
 | Child Learning Interface | It is the mode in which the child has a play environment in which he sees, receives education and tests what he has learned. |
 
