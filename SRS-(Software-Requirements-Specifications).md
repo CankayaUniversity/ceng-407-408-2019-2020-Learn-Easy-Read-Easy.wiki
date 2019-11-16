@@ -107,7 +107,7 @@ Our methodology that contributes to the development process we will use during t
 
 2.2.2.3. Admin should know how to use the phone.
 
-# 3. REQUIREMENTS SPECIFICATION
+# 3. Requirements Specification
 
 ## 3.1 External Interface Requirements
 
