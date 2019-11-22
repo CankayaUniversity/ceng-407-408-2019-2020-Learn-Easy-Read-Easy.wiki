@@ -53,6 +53,8 @@
 
       * 3.2.7  [Efficiency](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Learn-Easy-Read-Easy/wiki/SRS-(Software-Requirements-Specifications)#327-Efficiency)
 
+   3.3  [Functional Requirements](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Learn-Easy-Read-Easy/wiki/SRS-(Functional-Requirements)#33-Functional-Requirements)
+
 4. [References](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Learn-Easy-Read-Easy/wiki/SRS-(Software-Requirements-Specifications)#4-References)
 
 # 1. Introduction
