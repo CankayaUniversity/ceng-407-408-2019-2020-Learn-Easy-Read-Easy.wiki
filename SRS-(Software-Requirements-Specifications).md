@@ -53,7 +53,9 @@
 
       * 3.2.7  [Efficiency](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Learn-Easy-Read-Easy/wiki/SRS-(Software-Requirements-Specifications)#327-Efficiency)
 
-   3.3  [Functional Requirements](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Learn-Easy-Read-Easy/wiki/SRS-(Functional-Requirements)#33-Functional-Requirements)
+   3.3  [Performance Requirement](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Learn-Easy-Read-Easy/wiki/SRS-(Performance-Requirements)#33-Performance-Requirements)
+
+   3.4  [Functional Requirements](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Learn-Easy-Read-Easy/wiki/SRS-(Functional-Requirements)#34-Functional-Requirements)
 
 4. [References](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Learn-Easy-Read-Easy/wiki/SRS-(Software-Requirements-Specifications)#4-References)
 
@@ -196,7 +198,11 @@ Adobe Photoshop for 2-D images and 3ds Max for 3-D models will be used. Animatio
 3. Storage          : Between 850 MB and 1.2 GB, depending on the language version
 4. RAM              : Minimum of 512 MB, 2 GB is recommended
 
+## 3.4 Functional Requirements
 
+* User Use Case Diagram 
+
+![UserUseCase](https://user-images.githubusercontent.com/33478107/69454273-da6b7980-0d76-11ea-8e6b-1797a840cfc0.jpeg)
 
 
 # 4. References
