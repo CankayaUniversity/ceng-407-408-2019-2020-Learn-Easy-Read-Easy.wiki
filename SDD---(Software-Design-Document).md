@@ -3,17 +3,17 @@
 ## Table of Contents
 
 
-1. [INTRODUCTION](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Learn-Easy-Read-Easy/wiki/SDD---(Software-Design-Document))#1-introduction)
+1. [INTRODUCTION](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Learn-Easy-Read-Easy/wiki/SDD---(Software-Design-Document)#1-introduction)
 
-   1.1 [Purpose](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Learn-Easy-Read-Easy/wiki/SDD---(Software-Design-Document))#1.1-purpose)
+   1.1 [Purpose](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Learn-Easy-Read-Easy/wiki/SDD---(Software-Design-Document)#1.1-purpose)
 
-   1.2 [Scope](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Learn-Easy-Read-Easy/wiki/SDD---(Software-Design-Document))#1.2-scope)
+   1.2 [Scope](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Learn-Easy-Read-Easy/wiki/SDD---(Software-Design-Document)#1.2-scope)
 
    1.3 Glossary 
 
    1.4 Overview of Document
 
-   1.5 [Motivation]https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Learn-Easy-Read-Easy/wiki/SDD---(Software-Design-Document))#1.5-motivation)
+   1.5 [Motivation](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Learn-Easy-Read-Easy/wiki/SDD---(Software-Design-Document)#1.5-motivation)
 
 2. Architecture Design
 
