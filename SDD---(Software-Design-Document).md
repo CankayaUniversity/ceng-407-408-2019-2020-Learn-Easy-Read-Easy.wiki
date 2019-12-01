@@ -164,6 +164,11 @@ _Summary:_ This game can be used by children. No registration is required for ch
 
 ## 3. USE CASE REALIZATIONS 
 
+**LERE Project**
+
+![Modular Diagram](https://user-images.githubusercontent.com/40864882/69915132-c6053c00-145c-11ea-963f-8e77c1ca5ea4.jpg)
+
+
 ### 3.1 Brief Description of Figure 
 
 #### 3.1.1 GUI Design 
