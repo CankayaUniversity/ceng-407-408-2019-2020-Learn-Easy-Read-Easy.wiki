@@ -15,7 +15,7 @@
 
    1.5 [Motivation](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Learn-Easy-Read-Easy/wiki/SDD---(Software-Design-Document)#15-motivation)
 
-2. Architecture Design
+2. [Architecture Design](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Learn-Easy-Read-Easy/wiki/SDD---(Software-Design-Document)#2-architecture-design)
 
    2.1 Game Design Approach
 
