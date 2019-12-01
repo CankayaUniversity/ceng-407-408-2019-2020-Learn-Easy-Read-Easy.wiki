@@ -31,6 +31,15 @@
 
    2.3 [Activity Diagram](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Learn-Easy-Read-Easy/wiki/SDD---(Software-Design-Document)#23-activity-diagram)
 
+3. [USE CASE REALIZATIONS ](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Learn-Easy-Read-Easy/wiki/SDD---(Software-Design-Document)#3-use-case-realization)
+
+   3.1 [Brief Description of Figure](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Learn-Easy-Read-Easy/wiki/SDD---(Software-Design-Document)#31-brief-description-of-figure)
+
+   3.1.1 [GUI Design](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Learn-Easy-Read-Easy/wiki/SDD---(Software-Design-Document)#311-gui-design)
+
+   3.1.2 [Education Design](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Learn-Easy-Read-Easy/wiki/SDD---(Software-Design-Document)#312-education-design) 
+
+   3.1.3 [Education Game Testing Design](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Learn-Easy-Read-Easy/wiki/SDD---(Software-Design-Document)#313-education-game-testing-design)
 
 ## 1. INTRODUCTION
 
