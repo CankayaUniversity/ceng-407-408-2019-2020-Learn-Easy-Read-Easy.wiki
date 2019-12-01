@@ -90,20 +90,20 @@ For developing the project, we have planned to use Scrum which is an agile softw
 
 _**Summary:**_ This game can be used by kids and their parents. No registration is required for parents, but a simple encrypted login is requested from the parents in order to prevent children from accessing it.
 
-_**Actor:**_ Parents
+**Actor:** Parents
 
-_**Precondition:**_ User must run the program.
+**Precondition:** User must run the program.
 
 **1.** The user can log into parent mode with a simple encrypted login. The password is displayed randomly and is used as a verification code.
 **2.** The user (Parent) can view the statistical history by selecting the Parent Mode.
 
 **3.** User (Parent) can set or remove restrictions from the game in Parent Mode.
 
-_**Exception:**_ Database connection can be failed. 
+**Exception:** None 
 
-_**Post Conditions:**_ None 
+**Post Conditions:** None 
 
-**_Priority:_** Low
+**Priority:** Low
 
 ### 2.2.3 Child Learning and Gaming Mode
 
