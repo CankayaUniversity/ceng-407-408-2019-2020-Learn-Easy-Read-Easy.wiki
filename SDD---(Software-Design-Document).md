@@ -113,6 +113,7 @@ _Summary:_ This game can be used by kids and their parents. No registration is r
 _Summary:_ This game can be used by children. No registration is required for children. Children see the set of games their parents have set and can play designated games.
 
 **Actor:** Child
+
 **Precondition:** User must run the child game mode program.
 
 **Basic Sequence:**
