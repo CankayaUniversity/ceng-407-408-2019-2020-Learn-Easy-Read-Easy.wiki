@@ -67,7 +67,7 @@ For developing the project, we have planned to use Scrum which is an agile softw
 
 ### 2.2.1 Options Menu
 
-_Summary:_ Participant can login to child mode, can enter parent mode. It can raise and lower the music in the game with the help of sound control.
+**_Summary:_** Participant can login to child mode, can enter parent mode. It can raise and lower the music in the game with the help of sound control.
 
 **Basic Sequence:**
 
@@ -88,16 +88,16 @@ _Summary:_ Participant can login to child mode, can enter parent mode. It can ra
 
 ### 2.2.2 Parental Control Mode
 
-Summary: This game can be used by kids and their parents. No registration is required for children. No registration is required for parents, but a simple encrypted login is requested from the parents in order to prevent children from accessing it.
+_**Summary:**_ This game can be used by kids and their parents. No registration is required for parents, but a simple encrypted login is requested from the parents in order to prevent children from accessing it.
 
-Actor: Parents
+_**Actor:**_ Parents
 
-Precondition: User must run the program.
+_**Precondition:**_ User must run the program.
 
-1. The user can log into parent mode with a simple encrypted login. The password is displayed randomly and is used as a verification code.
-2. The user (Parent) can view the statistical history by selecting the Parent Mode.
+**1.** The user can log into parent mode with a simple encrypted login. The password is displayed randomly and is used as a verification code.
+**2.** The user (Parent) can view the statistical history by selecting the Parent Mode.
 
-3. User (Parent) can set or remove restrictions from the game in Parent Mode.
+**3.** User (Parent) can set or remove restrictions from the game in Parent Mode.
 
 _**Exception:**_ Database connection can be failed. 
 
