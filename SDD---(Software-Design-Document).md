@@ -23,13 +23,11 @@
 
    2.2 Architecture Design of Game
 
-      * 2.2.1 Profile Management
+      * 2.2.1 Options Menu
 
-      * 2.2.2 Options Menu
+      * 2.2.2 Parental Control Mode
 
-      * 2.2.3 Parental Control Mode
-
-      * 2.2.4 Child Learning and Gaming Mode
+      * 2.2.3 Child Learning and Gaming Mode
 
    2.3 Activity Diagram
 
