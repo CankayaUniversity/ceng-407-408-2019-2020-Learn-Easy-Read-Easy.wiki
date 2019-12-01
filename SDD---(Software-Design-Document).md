@@ -65,6 +65,8 @@ For developing the project, we have planned to use Scrum which is an agile softw
 
 ## 2.2 Architecture Design of Game
 
+When entering the application will face two options. These are the parent panel and the game panel. The parent panel will be able to view the statistics and settings from the repository within the application. The settings will have access to options where the parent can select the number of games to play and turn some in-game features on or off. The game panel includes educational and testing steps for children. Games are divided into 3 categories. The child will be able to see as many games on the screen as the parent allows and play them in order. Each category will contain its own type of games. In the games, there are educational, entertaining and test materials that deal with the subject of its kind. As the games are played, the next game will be passed and will close when the parent reaches the daily game limit. For completed items, a statistic based on the trial period will be issued and saved to be shown to the parent in the repository in the game.
+
 ### 2.2.1 Options Menu
 
 _Summary:_ Participant can login to child mode, can enter parent mode. It can raise and lower the music in the game with the help of sound control.
