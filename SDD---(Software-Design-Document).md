@@ -69,6 +69,25 @@ For developing the project, we have planned to use Scrum which is an agile softw
 
 ### 2.2.1 Options Menu
 
+_Summary:_ Participant can login to child mode, can enter parent mode. It can raise and lower the music in the game with the help of sound control.
+
+**Basic Sequence:**
+
+   **1.** The child can move to the play section by selecting options.
+
+   **2.** The parent can switch to the control menu by selecting the parent mode from the options menu.
+
+   **3.** The participant can change the volume level in the game by selecting Change volume settings from the options menu.
+
+   **4.** The participant can exit the system by pressing the exit button.
+
+Exception: None
+
+Post Conditions: None
+
+Priority: Medium
+
+
 ### 2.2.2 Parental Control Mode
 
 ### 2.2.3 Child Learning and Gaming Mode
