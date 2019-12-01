@@ -29,7 +29,7 @@
 
       * 2.2.3 Parental Control Mode
 
-      * 2.2.4 Child Learning and Testing Mode
+      * 2.2.4 Child Learning and Gaming Mode
 
    2.3 Activity Diagram
 
