@@ -4,7 +4,7 @@
 
 1. [INTRODUCTION](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Learn-Easy-Read-Easy/wiki/SDD-(Software-Design-Document)#1-introduction)
 
-   1.1 Purpose
+### 1.1 Purpose
 
 The purpose of this Software Design Document is providing the details of project titled as “LERE: Basic Education for Children with Autism”.
 
