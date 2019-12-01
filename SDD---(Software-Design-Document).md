@@ -67,30 +67,11 @@ For developing the project, we have planned to use Scrum which is an agile softw
 
 ## 2.2 Architecture Design of Simulation
 
-### 2.2.1 Profile Management
+### 2.2.1 Options Menu
 
-**_Summary:_** This game can be used by kids and their parents. No registration is required for children. No registration is required for parents, but a simple encrypted login is requested from the parents in order to prevent children from accessing it.
+### 2.2.2 Parental Control Mode
 
-_**Actor:**_ Children, Parents
-Precondition: User must run the program.
-
-1. The user can start the game directly by selecting the children mode.
-
-2. The user (Parent) can view the statistical history by selecting the Parent Mode.
-
-3. User (Parent) can set or remove restrictions from the game in Parent Mode.
-
-_**Exception:**_ Database connection can be failed. 
-
-_**Post Conditions:**_ None 
-
-_**Priority:**_ Low
-
-### 2.2.2 Options Menu
-
-### 2.2.3 Parental Control Mode
-
-### 2.2.4 Child Learning and Gaming Mode
+### 2.2.3 Child Learning and Gaming Mode
 
 # 4. References 
 
