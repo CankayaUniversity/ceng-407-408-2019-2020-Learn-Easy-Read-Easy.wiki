@@ -17,7 +17,7 @@
 
 2. Architecture Design
 
-   2.1 Simulation Design Approach
+   2.1 Game Design Approach
 
       * 2.1.1 Class Diagram
 
