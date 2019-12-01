@@ -19,7 +19,7 @@
 
    2.1 [Game Design Approach](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Learn-Easy-Read-Easy/wiki/SDD---(Software-Design-Document)#21-game-design-approach)
 
-      * 2.1.1 Class Diagram
+      * 2.1.1 [Class Diagram](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Learn-Easy-Read-Easy/wiki/SDD---(Software-Design-Document)#211-class-diagram)
 
    2.2 [Architecture Design of Game](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Learn-Easy-Read-Easy/wiki/SDD---(Software-Design-Document)#22-Architecture-Design-of-Game)
 
@@ -29,7 +29,7 @@
 
       * 2.2.3 [Child Learning and Gaming Mode](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Learn-Easy-Read-Easy/wiki/SDD---(Software-Design-Document)#222-Child-Learning-and-Gaming-Mode)
 
-   2.3 Activity Diagram
+   2.3 [Activity Diagram](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Learn-Easy-Read-Easy/wiki/SDD---(Software-Design-Document)#23-activity-diagram)
 
 
 ## 1. INTRODUCTION
