@@ -67,7 +67,7 @@ For developing the project, we have planned to use Scrum which is an agile softw
 
 ### 2.2.1 Options Menu
 
-**_Summary:_** Participant can login to child mode, can enter parent mode. It can raise and lower the music in the game with the help of sound control.
+_Summary:_ Participant can login to child mode, can enter parent mode. It can raise and lower the music in the game with the help of sound control.
 
 **Basic Sequence:**
 
@@ -88,7 +88,7 @@ For developing the project, we have planned to use Scrum which is an agile softw
 
 ### 2.2.2 Parental Control Mode
 
-_**Summary:**_ This game can be used by kids and their parents. No registration is required for parents, but a simple encrypted login is requested from the parents in order to prevent children from accessing it.
+_Summary:_ This game can be used by kids and their parents. No registration is required for parents, but a simple encrypted login is requested from the parents in order to prevent children from accessing it.
 
 **Actor:** Parents
 
@@ -110,10 +110,20 @@ _**Summary:**_ This game can be used by kids and their parents. No registration 
 
 ### 2.2.3 Child Learning and Gaming Mode
 
-**_Summary:_** This game can be used by children. No registration is required for children. Children see the set of games their parents have set and can play designated games.
+_Summary:_ This game can be used by children. No registration is required for children. Children see the set of games their parents have set and can play designated games.
 
-Actor: Child
-Precondition: User must run the child game mode program.
+**Actor:** Child
+**Precondition:** User must run the child game mode program.
+
+**Basic Sequence:**
+
+**1.** Çocuk giriş yaptığında karşısına 3 adet eğitim ve devamında o eğitimin oyunu gelir. Bunlar temel alfabe, renkler ve sayılardır.
+
+**2.** Çocuk alfabe ile başladığında seçili diğer türdeki oyunlar döngülü bir şekilde gelir.
+
+**3.** Çocuk günlük belirlenen oyunların tamamını bitirmeden çıkabilir.
+
+**4.** Çocuk günlük belirlenen oyunların tamamını bitirerek oyundan çıkış yapabilir.
 
 **Exception:** None
 
