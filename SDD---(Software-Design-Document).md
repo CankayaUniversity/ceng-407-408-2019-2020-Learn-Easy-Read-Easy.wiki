@@ -117,13 +117,13 @@ _Summary:_ This game can be used by children. No registration is required for ch
 
 **Basic Sequence:**
 
-**1.** Çocuk giriş yaptığında karşısına 3 adet eğitim ve devamında o eğitimin oyunu gelir. Bunlar temel alfabe, renkler ve sayılardır.
+**1.** When the child enters, he / she is faced with 3 education and the game of that education. These are basic alphabets, colors and numbers.
 
-**2.** Çocuk alfabe ile başladığında seçili diğer türdeki oyunlar döngülü bir şekilde gelir.
+**2.** When the child starts with the alphabet, other types of selected games come in a loop.
 
-**3.** Çocuk günlük belirlenen oyunların tamamını bitirmeden çıkabilir.
+**3.** The child may leave without completing all the games determined daily.
 
-**4.** Çocuk günlük belirlenen oyunların tamamını bitirerek oyundan çıkış yapabilir.
+**4.** The child can exit the game by completing all the games determined daily
 
 **Exception:** None
 
