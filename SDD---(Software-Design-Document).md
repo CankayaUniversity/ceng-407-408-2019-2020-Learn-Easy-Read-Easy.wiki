@@ -187,12 +187,16 @@ Some mini-tests will be carried out to reinforce the contents we have taught and
 
 ## 5. REFERENCES
 
-[1] [What is Autism?](https://www.visual-paradigm.com/guide/uml-unified-modeling-language/what-is-class-diagram/)
+[1] [What is autism?](https://otsimo.com/tr/otizm-nedir-otizmin-belirtileri-tedavisi/)
 
-[2] [What is 3Ds Max and What It is Use For?](https://www.wikizeroo.org/index.php?q=aHR0cHM6Ly9lbi53aWtpcGVkaWEub3JnL3dpa2kvQWN0aXZpdHlfZGlhZ3JhbQ)
+[2] [What is 3ds Max & What is it Used For?](https://conceptartempire.com/what-is-3ds-max/)
 
-[3] [What is Class Diagram](https://www.wikizeroo.org/index.php?q=aHR0cHM6Ly9lbi53aWtpcGVkaWEub3JnL3dpa2kvR3JhcGhpY2FsX3VzZXJfaW50ZXJmYWNl)
+[3] [What is Class Diagram?](https://www.visual-paradigm.com/guide/uml-unified-modeling-language/what-is-class-diagram/)
 
-[4] [Autism Spectrum Disorder](https://www.autismspeaks.org/what-autism#:~:targetText=Autism%2C%20or%20autism%20spectrum%20disorder,behaviors%2C%20speech%20and%20nonverbal%20communication.&targetText=We%20know%20that%20there%20is,of%20genetic%20and%20environmental%20factors.)   
+[4] [What is Activity Diagram?](https://www.wikizeroo.org/index.php?q=aHR0cHM6Ly9lbi53aWtpcGVkaWEub3JnL3dpa2kvQWN0aXZpdHlfZGlhZ3JhbQ)
+
+[5] [What is GUI?](https://www.wikizeroo.org/index.php?q=aHR0cHM6Ly9lbi53aWtpcGVkaWEub3JnL3dpa2kvR3JhcGhpY2FsX3VzZXJfaW50ZXJmYWNlX2J1aWxkZXI)
+
+[6] [Autism Spectrum Disorder](https://www.autismspeaks.org/what-autism#:~:targetText=Autism%2C%20or%20autism%20spectrum%20disorder,behaviors%2C%20speech%20and%20nonverbal%20communication.&targetText=We%20know%20that%20there%20is,of%20genetic%20and%20environmental%20factors.)   
 
 
