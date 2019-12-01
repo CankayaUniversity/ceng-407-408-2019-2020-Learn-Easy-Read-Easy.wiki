@@ -145,6 +145,9 @@ _Summary:_ This game can be used by children. No registration is required for ch
 
 #### 3.1.2 Education Design
 
+This is the part where the content is taught. Since more than one sensation is needed for the child to learn, sound and visuality will be utilized at the same time. The content will be associated with other objects, increasing the child's persistence in memory and facilitating learning. In particular, it is necessary to benefit from the concrete elements that it can see every day.
+When time passes over an item, the tutorial items will come back to refresh the child's knowledge.
+
 #### 3.1.3 Education Game Testing Design
 
 # 4. References 
