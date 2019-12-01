@@ -97,8 +97,10 @@ _**Summary:**_ This game can be used by kids and their parents. No registration 
 **Basic Sequence:**
 
 **1.** The user can log into parent mode with a simple encrypted login. The password is displayed randomly and is used as a verification code.
-**2.** The user (Parent) can view the statistical history by selecting the Parent Mode.
-**3.** User (Parent) can set or remove restrictions from the game in Parent Mode.
+
+**2.** The user can view the statistical history by selecting the Parent Mode.
+
+**3.** The user can set or remove restrictions from the game in Parent Mode.
 
 **Exception:** None 
 
