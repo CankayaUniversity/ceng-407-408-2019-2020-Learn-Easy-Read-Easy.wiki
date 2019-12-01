@@ -63,7 +63,7 @@ For developing the project, we have planned to use Scrum which is an agile softw
 
 ### 2.1.1 Class Diagram
 
-## 2.2 Architecture Design of Simulation
+## 2.2 Architecture Design of Game
 
 ### 2.2.1 Options Menu
 
