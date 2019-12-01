@@ -66,6 +66,16 @@ Formerly known as a 3D studio and 3D studio Max, 3ds Max is a 3D professional mo
 
 ### 1.3 Glossary
 
+|_Terminology_|_Description_|
+| ------ | ------ |
+| Unity 3D | Unity is a cross-platform game engine developed by Unity Technologies, primarily used to develop video games and simulations for computers, consoles and mobile devices. |
+| Autism | Autism is a congenital neurobiological disorder that is accepted to be caused by the different structure or functioning of the brain and nervous system. [2] |
+| Singleplayer | A game mode in which only one player plays the game. |
+| 3ds Max | 3ds Max is a computer graphics program for creating 3D models, animations, and digital images. [1] |
+| Frame Per Second | The number of complete scans of the display screen that occur each second. |
+| Parental Control System Interface | It is a parent mode where the child's development is monitored and some permissions are granted. |
+| Child Learning Interface | It is the mode in which the child has a play environment in which he sees, receives education and tests what he has learned. |
+
 ### 1.4 Overview of Document
 
 ### 1.5 Motivation
