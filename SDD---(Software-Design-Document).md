@@ -17,7 +17,7 @@
 
 2. [Architecture Design](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Learn-Easy-Read-Easy/wiki/SDD---(Software-Design-Document)#2-architecture-design)
 
-   2.1 Game Design Approach
+   2.1 [Game Design Approach](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Learn-Easy-Read-Easy/wiki/SDD---(Software-Design-Document)#21-game-design-approach)
 
       * 2.1.1 Class Diagram
 
