@@ -167,7 +167,7 @@ When time passes over an item, the tutorial items will come back to refresh the 
 
 #### 3.1.3 Education Game Testing Design
 
-## 5. References 
+## 5. REFERENCES
 
 [1] [Autism Spectrum Disorder](https://www.autismspeaks.org/what-autism#:~:targetText=Autism%2C%20or%20autism%20spectrum%20disorder,behaviors%2C%20speech%20and%20nonverbal%20communication.&targetText=We%20know%20that%20there%20is,of%20genetic%20and%20environmental%20factors.)   
 
