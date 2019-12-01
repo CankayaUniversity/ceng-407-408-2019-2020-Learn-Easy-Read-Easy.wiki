@@ -27,9 +27,9 @@
 
       * 2.2.2 Options Menu
 
-      * 2.2.3 Training Mode
+      * 2.2.3 Parental Control Mode
 
-      * 2.2.4 Battlefield Mode
+      * 2.2.4 Child Learning and Testing Mode
 
    2.3 Activity Diagram
 
