@@ -59,8 +59,8 @@ Formerly known as a 3D studio and 3D studio Max, 3ds Max is a 3D professional mo
 
 We are a group of senior students in computer engineering department who are interested gaming. We aimed to combine the fields of education and gaming in this project. We have chosen the game engine Unity 3D which all of the members of the group are already familiar to develop our project.  Aside from scripting, our project includes visual arts. It is our team members who will provide the necessary environment and 3d models for visual arts. 3ds Max is used for 3d modeling and environment.
 
-
-## 2.1 Game Design Approach
+## 2. Architecture Design
+### 2.1 Game Design Approach
 
 
 
