@@ -61,7 +61,7 @@ We are a group of senior students in computer engineering department who are int
 
 ## 2. Architecture Design
 ### 2.1 Game Design Approach
-
+For developing the project, we have planned to use Scrum which is an agile software development methodology. In scrum, main work is divided into sprints which should be completed within a certain period of time which could be 30 days on average(In addition, we met each weekends and merged our departments and carried out joint works on our project). Iteration length of every sprint must be equal, because scrum is an agile development methodology. Every Sprint includes tasks which has own story points and risk points. Development team should have a daily meeting every morning which should be maximum 15 minutes(We have made them via skype). Scrum has three main roles which are product owner, scrum master and development team. Product owner is the person who delivers the requirements, scrum master is the person who manages the development team. Development team is the group of developers who work on the project according to schedule. There are some advantages of Scrum. First advantage is that it is easier to cope with changes because of short sprints and constant feedback. Another advantage is problems can be handled swiftly due to morning meetings. By taking into consideration of these facts, Scrum is the most suitable methodology for the project.
 
 
 [1] [Autism Spectrum Disorder](https://www.autismspeaks.org/what-autism#:~:targetText=Autism%2C%20or%20autism%20spectrum%20disorder,behaviors%2C%20speech%20and%20nonverbal%20communication.&targetText=We%20know%20that%20there%20is,of%20genetic%20and%20environmental%20factors.)   
