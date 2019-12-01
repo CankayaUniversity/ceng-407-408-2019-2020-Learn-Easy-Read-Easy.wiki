@@ -21,13 +21,13 @@
 
       * 2.1.1 Class Diagram
 
-   2.2 Architecture Design of Game
+   2.2 [Architecture Design of Game](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Learn-Easy-Read-Easy/wiki/SDD---(Software-Design-Document)#22-Architecture-Design-of-Game)
 
-      * 2.2.1 Options Menu
+      * 2.2.1 [Options Menu](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Learn-Easy-Read-Easy/wiki/SDD---(Software-Design-Document)#221-Options-Menu)
 
-      * 2.2.2 Parental Control Mode
+      * 2.2.2 [Parental Control Mode](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Learn-Easy-Read-Easy/wiki/SDD---(Software-Design-Document)#222-Parental-Control-Mode)
 
-      * 2.2.3 Child Learning and Gaming Mode
+      * 2.2.3 [Child Learning and Gaming Mode](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Learn-Easy-Read-Easy/wiki/SDD---(Software-Design-Document)#222-Child-Learning-and-Gaming-Mode)
 
    2.3 Activity Diagram
 
