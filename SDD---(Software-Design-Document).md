@@ -21,3 +21,15 @@ The purpose of the project is to make this basic information permanent for child
 ### 1.5 Motivation
 
 We are a group of senior students in computer engineering department who are interested gaming. We aimed to combine the fields of education and gaming in this project. We have chosen the game engine Unity 3D which all of the members of the group are already familiar to develop our project.  Aside from scripting, our project includes visual arts. It is our team members who will provide the necessary environment and 3d models for visual arts. 3ds Max is used for 3d modeling and environment.
+
+## 2.Architecture Design
+### 2.1 Simulation Design Approach
+#### 2.1.1 Class Diagram
+### 2.2 Architecture Design of Simulation
+#### 2.2.1 Profile Management
+#### 2.2.2 Options Menu
+#### 2.2.3 Training Mode
+#### 2.2.4 Battlefield Mode
+### 2.3 Activity Diagram
+
+
