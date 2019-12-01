@@ -133,7 +133,7 @@ _Summary:_ This game can be used by children. No registration is required for ch
 **Priority:** Low
 
 ### 2.3 Activity Diagram
-
+![Activity Diagram](https://user-images.githubusercontent.com/40590296/69914290-956cd480-1453-11ea-94d8-6d15dae96b34.png)
 # 4. References 
 
 [1] [Autism Spectrum Disorder](https://www.autismspeaks.org/what-autism#:~:targetText=Autism%2C%20or%20autism%20spectrum%20disorder,behaviors%2C%20speech%20and%20nonverbal%20communication.&targetText=We%20know%20that%20there%20is,of%20genetic%20and%20environmental%20factors.)   
