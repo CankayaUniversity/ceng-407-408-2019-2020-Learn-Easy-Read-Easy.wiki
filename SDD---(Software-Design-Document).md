@@ -9,9 +9,9 @@
 
    1.2 [Scope](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Learn-Easy-Read-Easy/wiki/SDD---(Software-Design-Document)#12-Scope)
 
-   1.3 Glossary 
+   1.3 [Glossary](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Learn-Easy-Read-Easy/wiki/SDD---(Software-Design-Document)#13-glossary)
 
-   1.4 Overview of Document
+   1.4 [Overview of Document](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Learn-Easy-Read-Easy/wiki/SDD---(Software-Design-Document)#14-overview-of-document)
 
    1.5 [Motivation](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Learn-Easy-Read-Easy/wiki/SDD---(Software-Design-Document)#15-motivation)
 
@@ -62,7 +62,11 @@ Autism spectrum disorder is a complex neuro-developmental difference that is inn
 
 Formerly known as a 3D studio and 3D studio Max, 3ds Max is a 3D professional modeling, animation and rendering application build for making 3D animations, models, interactive games, visual effects for the entertainment industry. 3Ds Max plays a huge role in designing 2D cross-section shapes of 3D models. It can bring characters to life by using a special characteristic called the inverse kinematics which links different components of a character together. It has an amazing set of tools and commands and supports unique features that make it a user-friendly software. It has various unique built-in Primitive shapes such as teapots, cones, cubes, pyramids that are used as a foundation for model development. Working with this becomes more easy and fun when most of the tools and commands are right in front of the user and it doesn’t confuse them. This program is also used in the simulation of mechanical parts as it supports the NURBS feature that allows smooth modeling by using mathematical formulas. Character modeling is also made simpler as 3ds Max includes simulations for hair, skin, fur, and cloth. These inbuilt tools reduce the time taken for modeling and enhance the detailing. Some of the main advantages of using 3ds Max are; It supports a huge number of tools that are easily available for modeling, It is user-friendly in modeling and complex animation, It supports powerful and multiple tools for animation,  It supports the Material Editor that allows the user to create and edit materials and maps in their scenes. Because of all these features and advantages, we decided to use 3D Max in the modeling branch of our game development phase.
 
- ### 1.5 Motivation
+### 1.3 Glossary
+
+### 1.4 Overview of Document
+
+### 1.5 Motivation
 
 We are a group of senior students in computer engineering department who are interested gaming. We aimed to combine the fields of education and gaming in this project. We have chosen the game engine Unity 3D which all of the members of the group are already familiar to develop our project.  Aside from scripting, our project includes visual arts. It is our team members who will provide the necessary environment and 3d models for visual arts. 3ds Max is used for 3d modeling and environment.
 
