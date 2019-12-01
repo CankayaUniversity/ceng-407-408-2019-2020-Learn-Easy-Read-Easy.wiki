@@ -6,6 +6,12 @@
 
    1.1 Purpose
 
+The purpose of this Software Design Document is providing the details of project titled as “LERE: Basic Education for Children with Autism”.
+
+The target audience is Children with Autism. The game app is aimed at basic education for children. Letters, Numerals and Main colors are intended to teach.
+
+The purpose of the project is to make this basic information permanent for children with autism disability who have learning difficulties and who need basic information. This basic information is divided into 3 main groups. These groups consist of alphabet information, basic number information, and basic color information. It also consists of 2 modes: child and parent. Parental mode has been added to keep parents informed of children's development. Our project aims to give these information by considering the psychological status and learning speed of special children. It is aimed to reach a successful point by carrying out joint studies with professional people who closely observe the special situations of children with autism and conduct academic studies on this subject. This document includes detailed of software functionalities. Moreover, explains how children with autism disability interact and learn with the educational games.
+
    1.2 Scope 
 
    1.3 Glossary 
