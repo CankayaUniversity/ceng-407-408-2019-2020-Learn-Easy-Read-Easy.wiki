@@ -182,6 +182,9 @@ When time passes over an item, the tutorial items will come back to refresh the 
 
 #### 3.1.3 Education Game Testing Design
 
+Some mini-tests will be carried out to reinforce the contents we have taught and to test whether they have been learned. At the end of each game, the results of these tests will be sent to the parental panel as statistics. The tests should be such that they do not give negative feedback and reduce the motivation of the child when the child makes a mistake. When he does it right, he will benefit from visuals and sounds that will increase his motivation and show that he is doing it right. After a certain period of time, the content will be shown again after the training so that the content will not be forgotten and repeated. This will keep the information and statistics up to date.
+
+
 ## 5. REFERENCES
 
 [1] [Autism Spectrum Disorder](https://www.autismspeaks.org/what-autism#:~:targetText=Autism%2C%20or%20autism%20spectrum%20disorder,behaviors%2C%20speech%20and%20nonverbal%20communication.&targetText=We%20know%20that%20there%20is,of%20genetic%20and%20environmental%20factors.)   
