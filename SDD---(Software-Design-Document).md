@@ -69,6 +69,8 @@ For developing the project, we have planned to use Scrum which is an agile softw
 
 ### 2.2.1 Profile Management
 
+**_Summary:_** This game can be used by kids and their parents. No registration is required for children. No registration is required for parents, but a simple encrypted login is requested from the parents in order to prevent children from accessing it.
+
 ### 2.2.2 Options Menu
 
 ### 2.2.3 Parental Control Mode
