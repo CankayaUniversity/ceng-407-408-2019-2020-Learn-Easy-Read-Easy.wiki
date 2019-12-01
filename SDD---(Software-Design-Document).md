@@ -94,9 +94,10 @@ _**Summary:**_ This game can be used by kids and their parents. No registration 
 
 **Precondition:** User must run the program.
 
+**Basic Sequence:**
+
 **1.** The user can log into parent mode with a simple encrypted login. The password is displayed randomly and is used as a verification code.
 **2.** The user (Parent) can view the statistical history by selecting the Parent Mode.
-
 **3.** User (Parent) can set or remove restrictions from the game in Parent Mode.
 
 **Exception:** None 
@@ -106,6 +107,17 @@ _**Summary:**_ This game can be used by kids and their parents. No registration 
 **Priority:** Low
 
 ### 2.2.3 Child Learning and Gaming Mode
+
+**_Summary:_** This game can be used by children. No registration is required for children. Children see the set of games their parents have set and can play designated games.
+
+Actor: Child
+Precondition: User must run the child game mode program.
+
+**Exception:** None
+
+**Post Conditions:** None
+
+**Priority:** Low
 
 # 4. References 
 
