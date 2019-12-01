@@ -2,15 +2,10 @@
 
 ## Table of Contents
 
+
 1. [INTRODUCTION](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Learn-Easy-Read-Easy/wiki/SDD-(Software-Design-Document)#1-introduction)
 
-### 1.1 Purpose
-
-The purpose of this Software Design Document is providing the details of project titled as “LERE: Basic Education for Children with Autism”.
-
-The target audience is Children with Autism. The game app is aimed at basic education for children. Letters, Numerals and Main colors are intended to teach.
-
-The purpose of the project is to make this basic information permanent for children with autism disability who have learning difficulties and who need basic information. This basic information is divided into 3 main groups. These groups consist of alphabet information, basic number information, and basic color information. It also consists of 2 modes: child and parent. Parental mode has been added to keep parents informed of children's development. Our project aims to give these information by considering the psychological status and learning speed of special children. It is aimed to reach a successful point by carrying out joint studies with professional people who closely observe the special situations of children with autism and conduct academic studies on this subject. This document includes detailed of software functionalities. Moreover, explains how children with autism disability interact and learn with the educational games.
+   1.1 Purpose
 
    1.2 Scope 
 
@@ -18,18 +13,55 @@ The purpose of the project is to make this basic information permanent for child
 
    1.4 Overview of Document
 
-### 1.5 Motivation
+   1.5 Motivation
+
+2. Architecture Design
+
+   2.1 Simulation Design Approach
+
+      * 2.1.1 Class Diagram
+
+   2.2 Architecture Design of Simulation
+
+      * 2.2.1 Profile Management
+
+      * 2.2.2 Options Menu
+
+      * 2.2.3 Training Mode
+
+      * 2.2.4 Battlefield Mode
+
+   2.3 Activity Diagram
+
+
+## 1. INTRODUCTION
+
+###  1.1 Purpose
+
+The purpose of this Software Design Document is providing the details of project titled as “LERE: Basic Education for Children with Autism”.
+
+The target audience is Children with Autism. The game app is aimed at basic education for children. Letters, Numerals and Main colors are intended to teach.
+
+The purpose of the project is to make this basic information permanent for children with autism disability who have learning difficulties and who need basic information. This basic information is divided into 3 main groups. These groups consist of alphabet information, basic number information, and basic color information. It also consists of 2 modes: child and parent. Parental mode has been added to keep parents informed of children's development. Our project aims to give these information by considering the psychological status and learning speed of special children. It is aimed to reach a successful point by carrying out joint studies with professional people who closely observe the special situations of children with autism and conduct academic studies on this subject. This document includes detailed of software functionalities. Moreover, explains how children with autism disability interact and learn with the educational games.
+
+
+### 1.2 Scope 
+
+This document contains a complete description of the design of the LERE game project: LERE developed for the education of children with autism.
+
+Unity3D is a game engine which is used by many game and simulation developers for it is practical. There are various programming languages that can be used within Unity3D such as C# and JavaScript. It is a powerful cross-platform and it is easy to extract to build of the project for Windows, Mac OS X, Linux, Android, and IOS. In Unity 3D, script codes are compiled to native code and it is most likely to get a fast iteration time. One of Unity's other gaming engines is that it allows developers to write program code at the time of game development. Most of the other game engines have separated graphics and code, while Unity and graphics work together. This working logic gives the developer flexibility and shortens the development time. In addition to all these advantages, games written in Unity 3D can be played easily on low and mid-level computers (lowest 1.6 GHz processor, 500 MB ram). Because of these facts, we have chosen Unity3D as our development environment. 
+
+Autism spectrum disorder is a complex neuro-developmental difference that is innate or occurs in the early years of life. Autism is thought to be caused by some nervous system problems that affect the structure or functioning of the brain. Autism, or autism spectrum disorder (ASD), refers to a broad range of conditions characterized by challenges with social skills, repetitive behaviors, speech and nonverbal communication. We know that there is not one autism but many subtypes, most influenced by a combination of genetic and environmental factors. Because autism is a spectrum disorder, each person with autism has a distinct set of strengths and challenges. The ways in which people with autism learn, think and problem-solve can range from highly skilled to severely challenged. Some people with ASD may require significant support in their daily lives, while others may need less support and, in some cases, live entirely independently. Several factors may influence the development of autism, and it is often accompanied by sensory sensitivities and medical issues such as gastrointestinal (GI) disorders, seizures or sleep disorders, as well as mental health challenges such as anxiety, depression and attention issues. Indicators of autism usually appear by age 2 or 3. Some associated development delays can appear even earlier, and often, it can be diagnosed as early as 18 months. Research shows that early intervention leads to positive outcomes later in life for people with autism.[1]
+
+Formerly known as a 3D studio and 3D studio Max, 3ds Max is a 3D professional modeling, animation and rendering application build for making 3D animations, models, interactive games, visual effects for the entertainment industry. 3Ds Max plays a huge role in designing 2D cross-section shapes of 3D models. It can bring characters to life by using a special characteristic called the inverse kinematics which links different components of a character together. It has an amazing set of tools and commands and supports unique features that make it a user-friendly software. It has various unique built-in Primitive shapes such as teapots, cones, cubes, pyramids that are used as a foundation for model development. Working with this becomes more easy and fun when most of the tools and commands are right in front of the user and it doesn’t confuse them. This program is also used in the simulation of mechanical parts as it supports the NURBS feature that allows smooth modeling by using mathematical formulas. Character modeling is also made simpler as 3ds Max includes simulations for hair, skin, fur, and cloth. These inbuilt tools reduce the time taken for modeling and enhance the detailing. Some of the main advantages of using 3ds Max are; It supports a huge number of tools that are easily available for modeling, It is user-friendly in modeling and complex animation, It supports powerful and multiple tools for animation,  It supports the Material Editor that allows the user to create and edit materials and maps in their scenes. Because of all these features and advantages, we decided to use 3D Max in the modeling branch of our game development phase.
+
+ ### 1.5 Motivation
 
 We are a group of senior students in computer engineering department who are interested gaming. We aimed to combine the fields of education and gaming in this project. We have chosen the game engine Unity 3D which all of the members of the group are already familiar to develop our project.  Aside from scripting, our project includes visual arts. It is our team members who will provide the necessary environment and 3d models for visual arts. 3ds Max is used for 3d modeling and environment.
 
-## 2.Architecture Design
-### 2.1 Simulation Design Approach
-#### 2.1.1 Class Diagram
-### 2.2 Architecture Design of Simulation
-#### 2.2.1 Profile Management
-#### 2.2.2 Options Menu
-#### 2.2.3 Training Mode
-#### 2.2.4 Battlefield Mode
-### 2.3 Activity Diagram
+
+
+
+[1] [Autism Spectrum Disorder](https://www.autismspeaks.org/what-autism#:~:targetText=Autism%2C%20or%20autism%20spectrum%20disorder,behaviors%2C%20speech%20and%20nonverbal%20communication.&targetText=We%20know%20that%20there%20is,of%20genetic%20and%20environmental%20factors.)   
 
 
