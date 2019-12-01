@@ -31,7 +31,7 @@
 
    2.3 [Activity Diagram](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Learn-Easy-Read-Easy/wiki/SDD---(Software-Design-Document)#23-activity-diagram)
 
-3. [USE CASE REALIZATIONS ](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Learn-Easy-Read-Easy/wiki/SDD---(Software-Design-Document)#3-use-case-realization)
+3. [Use Case Realizations](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Learn-Easy-Read-Easy/wiki/SDD---(Software-Design-Document)#3-use-case-realization)
 
    3.1 [Brief Description of Figure](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Learn-Easy-Read-Easy/wiki/SDD---(Software-Design-Document)#31-brief-description-of-figure)
 
