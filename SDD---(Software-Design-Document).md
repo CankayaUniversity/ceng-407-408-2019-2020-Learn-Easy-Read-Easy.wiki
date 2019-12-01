@@ -81,11 +81,11 @@ _Summary:_ Participant can login to child mode, can enter parent mode. It can ra
 
    **4.** The participant can exit the system by pressing the exit button.
 
-Exception: None
+**Exception:** None
 
-Post Conditions: None
+**Post Conditions:** None
 
-Priority: Medium
+**Priority:** Medium
 
 
 ### 2.2.2 Parental Control Mode
