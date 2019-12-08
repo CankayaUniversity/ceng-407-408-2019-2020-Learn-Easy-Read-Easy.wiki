@@ -18,4 +18,4 @@ Our game is an educational game for children that will help the education of chi
 ***
 > ## Advisor :
 
-> Gül Tokdemir 
+> Dr. Gül Tokdemir 
