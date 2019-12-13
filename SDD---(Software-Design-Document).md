@@ -3,7 +3,7 @@
 ## Table of Contents
 
 
-1. [INTRODUCTION](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Learn-Easy-Read-Easy/wiki/SDD---(Software-Design-Document)#1-introduction)
+**1.** [INTRODUCTION](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Learn-Easy-Read-Easy/wiki/SDD---(Software-Design-Document)#1-introduction)
 
    1.1 [Purpose](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Learn-Easy-Read-Easy/wiki/SDD---(Software-Design-Document)#11-Purpose)
 
@@ -15,7 +15,7 @@
 
    1.5 [Motivation](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Learn-Easy-Read-Easy/wiki/SDD---(Software-Design-Document)#15-motivation)
 
-2. [ARCHITECTURE DESIGN](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Learn-Easy-Read-Easy/wiki/SDD---(Software-Design-Document)#2-architecture-design)
+**2.** [ARCHITECTURE DESIGN](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Learn-Easy-Read-Easy/wiki/SDD---(Software-Design-Document)#2-architecture-design)
 
    2.1 [Game Design Approach](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Learn-Easy-Read-Easy/wiki/SDD---(Software-Design-Document)#21-game-design-approach)
 
@@ -31,7 +31,7 @@
 
    2.3 [Activity Diagram](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Learn-Easy-Read-Easy/wiki/SDD---(Software-Design-Document)#23-activity-diagram)
 
-3. [USE CASE REALIZATIONS](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Learn-Easy-Read-Easy/wiki/SDD---(Software-Design-Document)#3-use-case-realizations)
+**3.** [USE CASE REALIZATIONS](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Learn-Easy-Read-Easy/wiki/SDD---(Software-Design-Document)#3-use-case-realizations)
 
    3.1 [Brief Description of Figure](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Learn-Easy-Read-Easy/wiki/SDD---(Software-Design-Document)#31-brief-description-of-figure)
 
@@ -41,7 +41,7 @@
 
    3.1.3 [Education Game Testing Design](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Learn-Easy-Read-Easy/wiki/SDD---(Software-Design-Document)#313-education-game-testing-design)
 
-5. [REFERENCES](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Learn-Easy-Read-Easy/wiki/SDD---(Software-Design-Document)#5-references)
+**4. **[REFERENCES](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Learn-Easy-Read-Easy/wiki/SDD---(Software-Design-Document)#5-references)
 
 ## 1. INTRODUCTION
 
@@ -185,7 +185,7 @@ When time passes over an item, the tutorial items will come back to refresh the 
 Some mini-tests will be carried out to reinforce the contents we have taught and to test whether they have been learned. At the end of each game, the results of these tests will be sent to the parental panel as statistics. The tests should be such that they do not give negative feedback and reduce the motivation of the child when the child makes a mistake. When he does it right, he will benefit from visuals and sounds that will increase his motivation and show that he is doing it right. After a certain period of time, the content will be shown again after the training so that the content will not be forgotten and repeated. This will keep the information and statistics up to date.
 
 
-## 5. REFERENCES
+## 4. REFERENCES
 
 [1] [What is autism?](https://otsimo.com/tr/otizm-nedir-otizmin-belirtileri-tedavisi/)
 
