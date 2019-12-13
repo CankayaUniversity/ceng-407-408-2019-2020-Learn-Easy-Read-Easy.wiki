@@ -43,6 +43,10 @@
 
 4. [REFERENCES](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Learn-Easy-Read-Easy/wiki/SDD---(Software-Design-Document)#4-references)
 
+
+***
+
+
 ## 1. INTRODUCTION
 
 ###  1.1 Purpose
@@ -162,6 +166,7 @@ _Summary:_ This game can be used by children. No registration is required for ch
 ### 2.3 Activity Diagram
 ![Activity Diagram](https://user-images.githubusercontent.com/40590296/69914290-956cd480-1453-11ea-94d8-6d15dae96b34.png)
 
+
 ## 3. USE CASE REALIZATIONS 
 
 **LERE Project**
@@ -183,6 +188,9 @@ When time passes over an item, the tutorial items will come back to refresh the 
 #### 3.1.3 Education Game Testing Design
 
 Some mini-tests will be carried out to reinforce the contents we have taught and to test whether they have been learned. At the end of each game, the results of these tests will be sent to the parental panel as statistics. The tests should be such that they do not give negative feedback and reduce the motivation of the child when the child makes a mistake. When he does it right, he will benefit from visuals and sounds that will increase his motivation and show that he is doing it right. After a certain period of time, the content will be shown again after the training so that the content will not be forgotten and repeated. This will keep the information and statistics up to date.
+
+
+***
 
 
 ## 4. REFERENCES
