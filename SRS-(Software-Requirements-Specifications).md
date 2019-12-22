@@ -201,6 +201,18 @@ Adobe Photoshop for 2-D images and 3ds Max for 3-D models will be used. Animatio
 ## 3.4 Functional Requirements
 
 * User Use Case Diagram 
+User Child 
+1: Categories -> Child can see all the categories that games consist of.
+2: Letter -> See all games which type of letter.
+3: Numbers -> See all games which type of numbers.
+4: Colors -> See all games which type of colors.
+
+User Parent 
+5: Options -> Parent control setting of games.
+6: Statisticals -> Main screen of parent panel that shows some information about child progress on games.
+7: Turn on/off Music -> Controling inner musics while game playing.
+8: Turn on/off Voice -> Controling inner voice of educational and indicator voice while game playing.
+9: Game Permission -> Controling amount of daily games which can be played by child.
 
 ![UseCaseDiagram](https://user-images.githubusercontent.com/40864882/71326968-40345800-2513-11ea-8c24-4bb88b715734.jpeg)
 
