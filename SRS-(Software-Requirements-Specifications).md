@@ -202,7 +202,7 @@ Adobe Photoshop for 2-D images and 3ds Max for 3-D models will be used. Animatio
 
 * User Use Case Diagram 
 
-![UserUseCase](https://user-images.githubusercontent.com/33478107/69454273-da6b7980-0d76-11ea-8e6b-1797a840cfc0.jpeg)
+![UseCaseDiagram](https://user-images.githubusercontent.com/40864882/71326968-40345800-2513-11ea-8c24-4bb88b715734.jpeg)
 
 
 # 4. References
