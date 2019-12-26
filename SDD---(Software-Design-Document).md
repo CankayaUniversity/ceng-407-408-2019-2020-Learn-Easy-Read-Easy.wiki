@@ -41,7 +41,7 @@
 
    3.1.3 [Education Game Testing Design](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Learn-Easy-Read-Easy/wiki/SDD---(Software-Design-Document)#313-education-game-testing-design)
 
-   3.1.4 [UI Design](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Learn-Easy-Read-Easy/wiki/SDD---(Software-Design-Document)#314-ui_design)
+   3.1.4 [Demo User Interface Design](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Learn-Easy-Read-Easy/wiki/SDD---(Software-Design-Document)#314-demo_user_interface_design)
 
 4. [REFERENCES](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Learn-Easy-Read-Easy/wiki/SDD---(Software-Design-Document)#4-references)
 
@@ -194,7 +194,7 @@ When time passes over an item, the tutorial items will come back to refresh the 
 
 Some mini-tests will be carried out to reinforce the contents we have taught and to test whether they have been learned. At the end of each game, the results of these tests will be sent to the parental panel as statistics. The tests should be such that they do not give negative feedback and reduce the motivation of the child when the child makes a mistake. When he does it right, he will benefit from visuals and sounds that will increase his motivation and show that he is doing it right. After a certain period of time, the content will be shown again after the training so that the content will not be forgotten and repeated. This will keep the information and statistics up to date.
 
-#### 3.1.4 UI Design
+#### 3.1.4 Demo User Interface Design
 
 * Player mode selection : 
 
