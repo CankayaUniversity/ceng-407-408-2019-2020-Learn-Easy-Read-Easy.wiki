@@ -1,6 +1,46 @@
 # PROJECT REPORT
 
 
+### Related Work
+
+* İçimdeki Hazine :
+
+Upon our research, we found the project "İçimdeki Hazine". This project is a project produced and sold by OTSİMO which we have received support from in the final project.
+İçimdeki Hazine Project is a project implemented under the auspices of the Ministry of National Education under the umbrella of Non-Barriers for the development of children with autism spectrum disorder. This project is an internationally certified and award-winning educational game application developed under the supervision of child psychologists and trainers to provide digital support to the education of children with autism spectrum disorder, down syndrome and learning difficulties.
+
+The project has two branches;
+* Education classes in schools where children with autism are educated
+* İçimdeki Hazine mobile app
+
+Education classes in schools for children with autism:
+In schools where students in need of special education under the Ministry of National Education are educated; architectural hardware and various educational materials are provided in line with the needs of the students. Various materials take place in the classrooms to be used in the education programs prepared considering the individual characteristics of the students. With the diversity of educational materials, development areas are included in the education-training process. Training materials; It is prepared in a variety of ways to develop receptive and expressive language, self-care, big-small muscle, social, physical and cognitive skills. Although the areas of development in individual education programs vary between students, the use of materials may vary. Tablets are provided to students and teachers in order to use students' interest in technology for teaching purposes. It is ensured that physical conditions are designed in accordance with the architectural equipment arrangements for students with autism. In addition to lighting, insulation, room temperature regulations, the absence of sharp corners, opening the windows from above and having plugs with covers are also made to ensure the safety of the educational environment.
+So far, education classes have been established in 11 schools in Istanbul, Izmir, Usak, Ankara, Karabuk, Nevsehir, Osmaniye, Kilis, Corum and Tekirdag.
+
+Mobile Application:
+The aim of this course is to teach basic information such as letters, numbers, colors, animals and objects to children with learning difficulties and focus problems through selection, matching, sorting, drawing and voice games developed by Applied Behavior Analysis (ABA) technique. The application, which can be downloaded to the tablet and phone, helps children with autism attend school. İçimdeki Hazine consists of two separate platforms dedicated to children and their families. The Children's section includes a variety of educational games that are opened in a specific order according to the age and educational status of the child with autism, as well as a Supportive and Alternative Communication System (AAC) for children with speech difficulties. The individually shaped curriculum adapts to the mental development of children. The children's section has no distractions, including ads and purchase options.
+The family section is the platform where you can review the child's development reports and configure the education settings. Through the family platform, you can access articles about autism, down syndrome and other special needs and have full access to your child's education.
+
+Game Reference:
+https://otsimo.com/tr/icimdeki-hazine-hakkinda/
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 ## Literature Review
 
 ## __Abstract__
