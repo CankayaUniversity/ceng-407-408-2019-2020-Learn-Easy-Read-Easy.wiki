@@ -41,7 +41,7 @@
 
    3.1.3 [Education Game Testing Design](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Learn-Easy-Read-Easy/wiki/SDD---(Software-Design-Document)#313-education-game-testing-design)
 
-   3.1.4 [Demo User Interface Design](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Learn-Easy-Read-Easy/wiki/SDD---(Software-Design-Document)#314-demo_user_interface_design)
+   3.1.4 [Demo User Interface Design](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Learn-Easy-Read-Easy/wiki/SDD---(Software-Design-Document)#314-demo-user-interface-design)
 
 4. [REFERENCES](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Learn-Easy-Read-Easy/wiki/SDD---(Software-Design-Document)#4-references)
 
