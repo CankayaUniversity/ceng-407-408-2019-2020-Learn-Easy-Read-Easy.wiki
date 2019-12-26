@@ -27,7 +27,7 @@ Otsimo It is aimed to provide support and development to children with autism co
 
 **How did the idea come about?**
 
-Otsimo is a project and organization that has emerged as a result of a computer engineer brother who has an autistic brother who wants to help his brother. Although his brother couldn't read it, he noticed that he had spent too much time on smart devices. But there is no educational practice for his brother with autism. Together with a close friend, they decided to make educational applications and laid the first foundations of Otsimo.
+Otsimo is a project and organization that has emerged as a result of a computer engineer brother who has an autistic brother who wants to help his brother. Although his brother couldn't read it, he noticed that he had spent too much time on smart devices. He bought a tablet computer but there is no educational practice for his brother with autism. Together with a close friend, they decided to make educational applications and laid the first foundations of Otsimo.
 
 ### 1.4 Related Work
 
