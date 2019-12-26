@@ -3,7 +3,7 @@
 
 ### Related Work
 
-* İçimdeki Hazine :
+##  İÇİMDEKİ HAZİNE :
 
 Upon our research, we found the project "İçimdeki Hazine". This project is a project produced and sold by OTSİMO which we have received support from in the final project.
 İçimdeki Hazine Project is a project implemented under the auspices of the Ministry of National Education under the umbrella of Non-Barriers for the development of children with autism spectrum disorder. This project is an internationally certified and award-winning educational game application developed under the supervision of child psychologists and trainers to provide digital support to the education of children with autism spectrum disorder, down syndrome and learning difficulties.
