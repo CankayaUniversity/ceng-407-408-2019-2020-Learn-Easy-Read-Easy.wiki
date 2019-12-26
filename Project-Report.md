@@ -8,7 +8,7 @@
    *  1.4 Related Work
    *  1.5 SolutionStatement
 
-2. [Related Work](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Learn-Easy-Read-Easy/wiki/Project-Report#2-related-work)
+2. [Literature Review](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Learn-Easy-Read-Easy/wiki/Project-Report#2-literatur-review)
 
 3. [SRS](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Learn-Easy-Read-Easy/wiki/Project-Report#2-srs)
 
@@ -18,7 +18,18 @@
 
 Our game is an educational game for children that will help the education of children in need of special attention. These special children have problems in learning the basic concepts, so a series of mobile games will be designed to provide them with the basic reading knowledge they can understand. The small games included in the content of the game will enable children to learn the basic knowledge they need to learn in a playful reality and with fun. The game will be designed in singleplayer mode. Parental control will be added as it is a children's game. At the end of this game, the children will be able to complete their education and get the information taught. If the child cannot complete the learning on the game pieces, that is, as a percentage of success, the child must repeat the level. Since the game will be controlled by the parents, game tracking is provided. The control of this doctrine will be reported so that the parent can follow it with the evaluation of each small game.
 
-### Related Work
+### 1.1 Company Background
+
+**What is Otsimo and When did Otsimo come to life?**
+
+Otsimo It is aimed to provide support and development to children with autism completely in education. Until now they developed more than 50 games with educators and families and created a free open source AAC communication tool for nonverbal children in different languages. Otsimo was developed in 2016 for children with autism. 
+
+
+**How did the idea come about?**
+
+Otsimo is a project and organization that has emerged as a result of a computer engineer brother who has an autistic brother who wants to help his brother. Although his brother couldn't read it, he noticed that he had spent too much time on smart devices. But there is no educational practice for his brother with autism. Together with a close friend, they decided to make educational applications and laid the first foundations of Otsimo.
+
+### 1.4 Related Work
 
 ##  İÇİMDEKİ HAZİNE :
 
@@ -40,16 +51,6 @@ The family section is the platform where you can review the child's development 
 Game Reference:
 https://otsimo.com/tr/icimdeki-hazine-hakkinda/
 
-### 1.1 Company Background
-
-**What is Otsimo and When did Otsimo come to life?**
-
-Otsimo It is aimed to provide support and development to children with autism completely in education. Until now they developed more than 50 games with educators and families and created a free open source AAC communication tool for nonverbal children in different languages. Otsimo was developed in 2016 for children with autism. 
-
-
-**How did the idea come about?**
-
-Otsimo is a project and organization that has emerged as a result of a computer engineer brother who has an autistic brother who wants to help his brother. Although his brother couldn't read it, he noticed that he had spent too much time on smart devices. But there is no educational practice for his brother with autism. Together with a close friend, they decided to make educational applications and laid the first foundations of Otsimo.
 
 
 
