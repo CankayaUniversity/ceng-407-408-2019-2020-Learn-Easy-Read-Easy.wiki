@@ -7,16 +7,7 @@ Our game is an educational game for children that will help the education of chi
 ***
 
 
->  ## Members : 
-
->   *  _Elif Solmaz_
-
->   * _Kenan Özütemiz_
-
->   * _Büşra Karausta_
+![Team](https://user-images.githubusercontent.com/40864882/71491328-2495be00-2841-11ea-8388-e5ed9e1edc2d.png)
 
 
 ***
-> ## Advisor :
-
-> Dr. Gül Tokdemir 
