@@ -3,6 +3,7 @@
 1. [Introduction](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Learn-Easy-Read-Easy/wiki/Project-Report#1-introduction)
 
    *  1.1 CompanyBackground
+
 **What is Otsimo and When did Otsimo come to life?**
 
 Otsimo It is aimed to provide support and development to children with autism completely in education. Until now they developed more than 50 games with educators and families and created a free open source AAC communication tool for nonverbal children in different languages. Otsimo was developed in 2016 for children with autism. 
