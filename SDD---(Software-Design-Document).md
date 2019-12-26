@@ -208,11 +208,11 @@ Some mini-tests will be carried out to reinforce the contents we have taught and
 
 ![Drawing_A](https://user-images.githubusercontent.com/40864882/71489794-7423bc00-2838-11ea-9599-533ce61fe5f2.png)
 
-* A Game Education : 
+* A - Game Education : 
 
 ![A_game](https://user-images.githubusercontent.com/40864882/71489777-5a827480-2838-11ea-8b88-fd4cb8e6803c.png)
 
-* C Drawing Education :
+* C - Drawing Education :
 
 ![Drawing_C](https://user-images.githubusercontent.com/40864882/71489798-7e45ba80-2838-11ea-8104-317faf90228f.png)
 
