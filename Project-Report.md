@@ -1,5 +1,22 @@
 # PROJECT REPORT
 
+1. [Introduction](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Learn-Easy-Read-Easy/wiki/Project-Report#1-introduction)
+
+   *  1.1 CompanyBackground
+   *  1.2 Motivation
+   *  1.3 ProblemStatement
+   *  1.4 Related Work
+   *  1.5 SolutionStatement
+
+2. [Related Work](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Learn-Easy-Read-Easy/wiki/Project-Report#2-related-work)
+
+3. [SRS](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Learn-Easy-Read-Easy/wiki/Project-Report#2-srs)
+
+4. [SDD](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Learn-Easy-Read-Easy/wiki/Project-Report#2-sdd)
+
+### 1. Introduction
+
+Our game is an educational game for children that will help the education of children in need of special attention. These special children have problems in learning the basic concepts, so a series of mobile games will be designed to provide them with the basic reading knowledge they can understand. The small games included in the content of the game will enable children to learn the basic knowledge they need to learn in a playful reality and with fun. The game will be designed in singleplayer mode. Parental control will be added as it is a children's game. At the end of this game, the children will be able to complete their education and get the information taught. If the child cannot complete the learning on the game pieces, that is, as a percentage of success, the child must repeat the level. Since the game will be controlled by the parents, game tracking is provided. The control of this doctrine will be reported so that the parent can follow it with the evaluation of each small game.
 
 ### Related Work
 
@@ -41,7 +58,7 @@ https://otsimo.com/tr/icimdeki-hazine-hakkinda/
 
 
 
-## Literature Review
+## 2. Literature Review
 
 ## __Abstract__
 
@@ -97,7 +114,7 @@ with autism and enhance autonomy as much as possible through the use of the late
 
 Nowadays, people with disabilities specifically persons with difficulties in social and emotional aspects spend and enhance their implications through playing mobile game applications that were in line in the augmentation of their impairments. Through thorough study and analysis of the existing studies presented by many authors about children with autism, the researchers created a mobile game application wherein students with autism can learn and have fun guided by their guardian. The features of this game application have a scoring system for focus monitoring, eyecatching graphics, simple level of exercises, video tutorial and background music that coincide with the current educational teachings. [6]  
 
-## SDD
+## 3. SDD
 
 ## 1. INTRODUCTION
 
@@ -269,7 +286,7 @@ Some mini-tests will be carried out to reinforce the contents we have taught and
 
 ***
 
-## SRS
+## 4. SRS
 
 # 1. Introduction
 
