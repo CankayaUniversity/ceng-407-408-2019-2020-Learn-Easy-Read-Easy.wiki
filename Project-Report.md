@@ -4,9 +4,9 @@
 
    *  1.1 Company Background
    *  1.2 Motivation
-   *  1.3 ProblemStatement
+   *  1.3 Problem Statement
    *  1.4 Related Work
-   *  1.5 SolutionStatement
+   *  1.5 Solution Statement
 
 2. [Literature Review](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Learn-Easy-Read-Easy/wiki/Project-Report#2-literatur-review)
 
@@ -28,6 +28,14 @@ Otsimo It is aimed to provide support and development to children with autism co
 **How did the idea come about?**
 
 Otsimo is a project and organization that has emerged as a result of a computer engineer brother who has an autistic brother who wants to help his brother. Although his brother couldn't read it, he noticed that he had spent too much time on smart devices. He bought a tablet computer but there is no educational practice for his brother with autism. Together with a close friend, they decided to make educational applications and laid the first foundations of Otsimo.
+
+### 1.2 Motivation
+
+We are a group of senior students in computer engineering department who are interested gaming. We aimed to combine the fields of education and gaming in this project. We have chosen the game engine Unity 3D which all of the members of the group are already familiar to develop our project. Aside from scripting, our project includes visual arts. It is our team members who will provide the necessary environment and 3d models for visual arts. 3ds Max is used for 3d modeling and environment.
+
+### 1.3 Problem Statement
+
+The education of special children requires extra attention for every family. Both at school and at home, it is necessary to complete their shortcomings by considering their situation. Having different learning speeds than their peers, these children can also interpret everything around them differently. What they need to learn before and after school is not only at school but also at home with their families. This is the main goal of our practice. We designed this application to enable children to continue their education at home and leave it to the parents' control. We made our practice play to contribute to children's learning speed. Especially because visuality has a very effective power on children, we aimed to reinforce what they learn with games.
 
 ### 1.4 Related Work
 
@@ -52,7 +60,7 @@ Game Reference:
 https://otsimo.com/tr/icimdeki-hazine-hakkinda/
 
 
-
+### 1.5 Solution Statement
 
 
 
