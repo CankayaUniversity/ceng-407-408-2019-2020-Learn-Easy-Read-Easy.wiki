@@ -84,6 +84,8 @@ Formerly known as a 3D studio and 3D studio Max, 3ds Max is a 3D professional mo
 
 ### 1.4 Overview of Document
 
+There are three main sections to this document. The first part, “Introduction", generally describes the main purpose, scope and glossary of this project. The second part, “Overall Description”, shows the system environment, materials used and usage status diagrams and functional requirements. In the third section, "Requirements Specification” contains a more detailed description of Portability, Performance, Usability, Adaptability, Security Requirements, Extensibility, and Efficiency.
+
 ### 1.5 Motivation
 
 We are a group of senior students in computer engineering department who are interested gaming. We aimed to combine the fields of education and gaming in this project. We have chosen the game engine Unity 3D which all of the members of the group are already familiar to develop our project.  Aside from scripting, our project includes visual arts. It is our team members who will provide the necessary environment and 3d models for visual arts. 3ds Max is used for 3d modeling and environment.
