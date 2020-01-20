@@ -79,12 +79,12 @@ Formerly known as a 3D studio and 3D studio Max, 3ds Max is a 3D professional mo
 | Singleplayer | A game mode in which only one player plays the game. |
 | 3ds Max | 3ds Max is a computer graphics program for creating 3D models, animations, and digital images. [2] |
 | Class Diagram | In software engineering, a class diagram in the Unified Modeling Language (UML) is a type of static structure diagram that describes the structure of a system by showing the system's classes, their attributes, operations (or methods), and the relationships among objects.[3] |
-| Activity Diagram | Activity diagrams are graphical representations of workflows of stepwise activities and actions with support for choice, iteration and concurrency.[4] |
-| GUI | The GUI(Graphical User Interface)  is a form of user interface that allows users to interact with electronic devices through graphical icons and audio indicator such as primary notation, instead of text-based user interfaces, typed command labels or text navigation.[5] |
+| Activity Diagram | Activity diagrams are graphical representations of workflows of stepwise activities and actions with support for choice, iteration, and concurrency.[4] |
+| GUI | The GUI(Graphical User Interface)  is a form of user interface that allows users to interact with electronic devices through graphical icons and an audio indicators such as primary notation, instead of text-based user interfaces, typed command labels or text navigation.[5] |
 
 ### 1.4 Overview of Document
 
-There are three main sections to this document. The first part, “Introduction", generally describes the main purpose, scope and glossary of this project. The second part, “Overall Description”, shows the system environment, materials used and usage status diagrams and functional requirements. In the other sections contain Architectıre Design, Use Case Realizations and all brief descriptions.
+There are three main sections to this document. The first part, generally describes the main purpose, scope, and glossary of this project. The second part shows the system environment, materials used and usage status diagrams and functional requirements. The other sections contain Architectıre Design, Use Case Realizations and all brief descriptions.
 
 ### 1.5 Motivation
 
