@@ -1,1 +1,1 @@
-![](![image](https://i.hizliresim.com/tp0Pzc.png))
+![ProjectPoster](https://i.hizliresim.com/tp0Pzc.png)
