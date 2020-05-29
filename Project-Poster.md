@@ -1,1 +1,1 @@
-![ProjectPoster](https://i.hizliresim.com/tp0Pzc.png)
+![ProjectPoster](https://i.imgyukle.com/2020/05/29/ypii5y.png)
