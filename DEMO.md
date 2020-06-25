@@ -3,4 +3,4 @@
 
 
 
-[LERE DEMO Version 1.1.0](https://www.youtube.com/watch?v=8gSIH0E7PbI)
+[LERE DEMO Version 1.1.0](https://youtu.be/AvEkIQpGln4)
